@@ -1,0 +1,2140 @@
+<!DOCTYPE html>
+<html lang="gu" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>🎯 TET-1 લક્ષ્યવેધ 2026 | 100 MCQ Test</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-2: #eef2f8;
+      --text: #111827;
+      --muted: #5b6475;
+      --border: #dce3ef;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #f59e0b;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --radius: 16px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1c2842;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #26344f;
+      --primary: #3b82f6;
+      --primary-dark: #60a5fa;
+      --accent: #fbbf24;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.16);
+      --danger: #f87171;
+      --danger-bg: rgba(248, 113, 113, 0.16);
+      --warning: #fbbf24;
+      --warning-bg: rgba(251, 191, 36, 0.16);
+      --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; overflow-x: hidden;
+      background: var(--bg); color: var(--text);
+      font-family: "Noto Sans Gujarati", "Shruti", "Nirmala UI", system-ui, -apple-system, sans-serif;
+      font-size: 16px; line-height: 1.55;
+    }
+    body {
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+      min-height: 100dvh;
+    }
+    .app { max-width: 720px; margin: 0 auto; padding: 12px 14px 36px; }
+    .screen { display: none; animation: fadeIn 0.22s ease; }
+    .screen.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 12px;
+    }
+    .brand-pill {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700;
+      color: var(--primary); background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 999px;
+    }
+    .icon-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      border-radius: 12px; padding: 8px 12px; font-size: 14px; font-weight: 700;
+      cursor: pointer; min-height: 40px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px;
+      margin-bottom: 14px;
+    }
+    .hero {
+      text-align: center;
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+      color: #fff; border: none; padding: 24px 18px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.3; }
+    .hero .sub { font-size: 13px; opacity: 0.9; letter-spacing: 0.6px; font-weight: 600; }
+    .hero .quote {
+      margin: 14px auto 0; max-width: 92%; font-size: 15px; line-height: 1.5;
+      background: rgba(255,255,255,0.12); padding: 10px 14px; border-radius: 12px;
+    }
+    .info-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 14px 0;
+    }
+    .info-item {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 10px 12px; text-align: center;
+    }
+    .info-item .lbl { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .info-item .val { font-size: 17px; font-weight: 800; color: var(--text); margin-top: 2px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 5px; }
+    .field input {
+      width: 100%; padding: 13px 14px; border-radius: 12px; border: 1.5px solid var(--border);
+      background: var(--surface-2); color: var(--text); font-size: 16px; outline: none;
+      font-family: inherit;
+    }
+    .field input:focus { border-color: var(--primary); }
+    .btn {
+      width: 100%; border: none; border-radius: 14px; padding: 14px 16px;
+      font-size: 16px; font-weight: 800; font-family: inherit; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: linear-gradient(135deg, #1d4ed8, #2563eb); color: #fff; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-success { background: linear-gradient(135deg, #15803d, #16a34a); color: #fff; }
+    .btn-warning { background: var(--warning-bg); color: var(--warning); border: 1px solid var(--warning); }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .branding-foot {
+      text-align: center; font-size: 13px; color: var(--muted); line-height: 1.6;
+      padding: 8px 4px;
+    }
+
+    /* Sticky Test Header */
+    .sticky-header {
+      position: sticky; top: env(safe-area-inset-top); z-index: 30;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; box-shadow: var(--shadow); padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+    .sh-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .sh-title { font-size: 14px; font-weight: 800; color: var(--primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .timer {
+      font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 900;
+      padding: 4px 10px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .timer.warn { background: var(--warning-bg); color: var(--warning); border-color: var(--warning); }
+    .timer.crit { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); animation: pulse 1s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.65} }
+    .sh-meta {
+      display: flex; justify-content: space-between; font-size: 12px; color: var(--muted);
+      margin-top: 6px; font-weight: 700;
+    }
+    .prog-track { height: 7px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-top: 7px; }
+    .prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #2563eb, #16a34a); transition: width 0.25s ease; }
+
+    /* Question */
+    .q-badge-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .q-badge {
+      font-size: 13px; font-weight: 800; color: var(--primary);
+      background: var(--surface-2); padding: 4px 10px; border-radius: 999px;
+    }
+    .q-text { font-size: 18px; font-weight: 700; line-height: 1.55; margin: 0 0 14px; }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left; display: flex; align-items: flex-start; gap: 10px;
+      background: var(--surface-2); color: var(--text); border: 1.5px solid var(--border);
+      border-radius: 14px; padding: 12px 13px; font-size: 16px; line-height: 1.45;
+      font-family: inherit; font-weight: 600; cursor: pointer; min-height: 50px;
+    }
+    .opt-key {
+      min-width: 28px; height: 28px; border-radius: 8px; background: var(--surface);
+      border: 1px solid var(--border); display: inline-flex; align-items: center;
+      justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0;
+    }
+    .opt-btn.correct { background: var(--success-bg); border-color: var(--success); color: var(--success); }
+    .opt-btn.correct .opt-key { background: var(--success); color: #fff; border-color: var(--success); }
+    .opt-btn.wrong { background: var(--danger-bg); border-color: var(--danger); color: var(--danger); }
+    .opt-btn.wrong .opt-key { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .opt-btn:disabled { cursor: default; }
+
+    .eval-box {
+      display: none; margin-top: 14px; padding: 12px 14px; border-radius: 14px;
+      border-left: 5px solid var(--primary); background: var(--surface-2);
+    }
+    .eval-box.show { display: block; }
+    .eval-box.ok { border-left-color: var(--success); background: var(--success-bg); }
+    .eval-box.no { border-left-color: var(--danger); background: var(--danger-bg); }
+    .eval-status { font-weight: 900; font-size: 15px; margin-bottom: 4px; }
+    .eval-exp { font-size: 14.5px; color: var(--text); }
+
+    .nav-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 12px; }
+    .nav-row .btn { padding: 11px 8px; font-size: 14px; }
+
+    /* Progress & Navigator */
+    .stats-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; }
+    .stat-mini { background: var(--surface-2); border-radius: 10px; padding: 7px 4px; border: 1px solid var(--border); }
+    .stat-mini .n { font-size: 15px; font-weight: 900; }
+    .stat-mini .t { font-size: 11px; color: var(--muted); font-weight: 700; }
+    .nav-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px;
+      margin-top: 10px; max-height: 220px; overflow-y: auto; padding-right: 2px;
+    }
+    .nav-dot {
+      height: 36px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--text); font-weight: 800; font-size: 12px;
+      cursor: pointer; position: relative;
+    }
+    .nav-dot.current { outline: 2.5px solid var(--primary); outline-offset: 1px; }
+    .nav-dot.correct { background: var(--success-bg); color: var(--success); border-color: var(--success); }
+    .nav-dot.wrong { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+    .nav-dot.review::after {
+      content: ""; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px;
+      border-radius: 50%; background: var(--accent);
+    }
+    .nav-dot:disabled { opacity: 0.4; cursor: not-allowed; }
+    .lock-note { font-size: 13px; color: var(--muted); text-align: center; margin-top: 8px; }
+
+    /* Result Dashboard */
+    .ring-wrap { display: flex; flex-direction: column; align-items: center; margin: 12px 0 16px; }
+    .ring {
+      width: 148px; height: 148px; border-radius: 50%;
+      background: conic-gradient(var(--success) 0deg, var(--surface-2) 0deg);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: var(--shadow);
+    }
+    .ring-inner {
+      width: 114px; height: 114px; border-radius: 50%; background: var(--surface);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    .ring-pct { font-size: 28px; font-weight: 900; line-height: 1; }
+    .ring-lbl { font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 4px; }
+    .badge-perf {
+      display: inline-block; margin-top: 10px; padding: 6px 16px; border-radius: 999px;
+      font-weight: 900; font-size: 14px; background: var(--warning-bg); color: var(--warning);
+      border: 1px solid var(--warning);
+    }
+    .res-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px; }
+    .res-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px; text-align: center; }
+    .res-box .v { font-size: 18px; font-weight: 900; }
+    .res-box .k { font-size: 12px; color: var(--muted); font-weight: 700; }
+    .review-item {
+      border: 1px solid var(--border); border-radius: 14px; padding: 12px; margin-bottom: 10px;
+      background: var(--surface-2);
+    }
+    .review-item.ok { border-left: 5px solid var(--success); }
+    .review-item.no { border-left: 5px solid var(--danger); }
+    .review-item.na { border-left: 5px solid var(--muted); }
+    .rev-q { font-weight: 800; font-size: 15.5px; margin-bottom: 6px; }
+    .rev-line { font-size: 14px; margin: 3px 0; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(2, 6, 23, 0.65); z-index: 99;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%; max-width: 400px; background: var(--surface); border-radius: 18px;
+      padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.35); border: 1px solid var(--border);
+    }
+    .modal h3 { margin: 0 0 8px; font-size: 19px; }
+    .modal p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+    .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="topbar">
+      <div class="brand-pill">🎯 TET-1 લક્ષ્યવેધ 2026</div>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Theme toggle">🌙 Dark</button>
+    </div>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcomeScreen" class="screen active">
+      <div class="card hero">
+        <h1>🎯 TET-1 લક્ષ્યવેધ 2026</h1>
+        <div class="sub">TEACHER ELIGIBILITY TEST – I • PREMIUM PRACTICE SERIES</div>
+        <div class="quote">“તમારું લક્ષ્ય માત્ર પાસ થવાનું નથી...<br/>TET-1માં શ્રેષ્ઠ પ્રદર્શન કરવાનું છે!”</div>
+      </div>
+
+      <div class="card">
+        <div style="text-align:center;font-weight:800;font-size:15px;color:var(--primary);margin-bottom:8px;">
+          📚 ડી.એલ.એડ્. દ્વિતીય વર્ષ | કોર્સ – 1 (અ): એકમ–1 અને એકમ–4
+        </div>
+        <div class="info-grid">
+          <div class="info-item"><div class="lbl">કુલ પ્રશ્નો</div><div class="val" id="infoTotalQ">100</div></div>
+          <div class="info-item"><div class="lbl">કુલ ગુણ</div><div class="val" id="infoTotalM">100</div></div>
+          <div class="info-item"><div class="lbl">સમય</div><div class="val" id="infoDuration">60 મિનિટ</div></div>
+          <div class="info-item"><div class="lbl">Negative Marking</div><div class="val" id="infoNeg">નહીં</div></div>
+        </div>
+        <div class="field">
+          <label for="studentName">વિદ્યાર્થીનું નામ <span style="color:var(--danger)">*</span></label>
+          <input id="studentName" type="text" placeholder="તમારું પૂરું નામ લખો" autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="rollNumber">Roll Number / ID (વૈકલ્પિક)</label>
+          <input id="rollNumber" type="text" placeholder="દા.ત. TET-101" />
+        </div>
+        <button id="startBtn" class="btn btn-primary" type="button">🚀 TEST શરૂ કરો</button>
+      </div>
+
+      <div class="branding-foot">
+        <strong>શાહરૂખખાન ચૌહાણ</strong><br/>
+        નઘાતપોર પ્રાથમિક શાળા • તા. ગરુડેશ્વર • જી. નર્મદા
+      </div>
+    </section>
+
+    <!-- TEST SCREEN -->
+    <section id="testScreen" class="screen">
+      <div class="sticky-header">
+        <div class="sh-top">
+          <div class="sh-title">🎯 TET-1 લક્ષ્યવેધ 2026</div>
+          <div id="timerDisplay" class="timer">01:00:00</div>
+        </div>
+        <div class="sh-meta">
+          <span id="hdrQPos">પ્રશ્ન 01 / 100</span>
+          <span id="hdrAttempted">Attempted: 0</span>
+          <span id="hdrScore">Score: 0</span>
+        </div>
+        <div class="prog-track"><div id="progFill" class="prog-fill"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="q-badge-row">
+          <span id="qBadge" class="q-badge">QUESTION 01 / 100</span>
+          <span id="qOrigBadge" style="font-size:12px;color:var(--muted);font-weight:700;"></span>
+        </div>
+        <p id="qText" class="q-text"></p>
+        <div id="optionsBox" class="options"></div>
+        <div id="evalBox" class="eval-box" aria-live="polite">
+          <div id="evalStatus" class="eval-status"></div>
+          <div id="evalExp" class="eval-exp"></div>
+        </div>
+        <div class="nav-row">
+          <button id="prevBtn" class="btn btn-secondary" type="button">← PREVIOUS</button>
+          <button id="reviewFlagBtn" class="btn btn-warning" type="button">🔖 REVIEW</button>
+          <button id="nextBtn" class="btn btn-primary" type="button" disabled>NEXT →</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:800;font-size:14px;margin-bottom:8px;">📊 Live Progress & Question Navigator</div>
+        <div class="stats-row">
+          <div class="stat-mini"><div class="n" id="stAtt">0</div><div class="t">Attempted</div></div>
+          <div class="stat-mini"><div class="n" id="stRem">100</div><div class="t">Remaining</div></div>
+          <div class="stat-mini"><div class="n" id="stCor" style="color:var(--success)">0</div><div class="t">Correct</div></div>
+          <div class="stat-mini"><div class="n" id="stWrg" style="color:var(--danger)">0</div><div class="t">Wrong</div></div>
+          <div class="stat-mini"><div class="n" id="stRev" style="color:var(--warning)">0</div><div class="t">Review</div></div>
+        </div>
+        <div id="navGrid" class="nav-grid"></div>
+      </div>
+
+      <div class="card">
+        <button id="submitBtn" class="btn btn-success" type="button" disabled>🏁 SUBMIT TEST</button>
+        <div id="submitLockNote" class="lock-note"></div>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="resultScreen" class="screen">
+      <div class="card" style="text-align:center;">
+        <h2 style="margin:0 0 4px;">🏆 TEST COMPLETED</h2>
+        <div id="resStudentName" style="font-weight:800;color:var(--primary);font-size:17px;"></div>
+        <div id="resRoll" style="font-size:13px;color:var(--muted);"></div>
+        <div class="ring-wrap">
+          <div id="scoreRing" class="ring">
+            <div class="ring-inner">
+              <div id="resPct" class="ring-pct">0%</div>
+              <div class="ring-lbl">SCORE</div>
+            </div>
+          </div>
+          <div id="resBadge" class="badge-perf">KEEP GOING</div>
+          <div id="resMsg" style="margin-top:8px;font-size:14.5px;color:var(--muted);"></div>
+        </div>
+
+        <div class="res-grid">
+          <div class="res-box"><div class="v" id="resScore">0 / 100</div><div class="k">Score</div></div>
+          <div class="res-box"><div class="v" id="resAcc">0%</div><div class="k">Accuracy</div></div>
+          <div class="res-box"><div class="v" id="resCor" style="color:var(--success)">0</div><div class="k">Correct</div></div>
+          <div class="res-box"><div class="v" id="resWrg" style="color:var(--danger)">0</div><div class="k">Wrong</div></div>
+          <div class="res-box"><div class="v" id="resUn">0</div><div class="k">Unanswered</div></div>
+          <div class="res-box"><div class="v" id="resTime">00:00:00</div><div class="k">Time Taken</div></div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button id="shareScoreBtn" class="btn btn-primary" type="button">📤 SHARE MY SCORE</button>
+          <button id="shareCardBtn" class="btn btn-secondary" type="button">📸 SAVE / SHARE RESULT CARD</button>
+          <button id="toggleReviewBtn" class="btn btn-secondary" type="button">📖 VIEW ANSWERS</button>
+          <button id="restartBtn" class="btn btn-warning" type="button">🔄 નવી ટેસ્ટ શરૂ કરો</button>
+        </div>
+      </div>
+
+      <div id="reviewSection" class="card" style="display:none;">
+        <h3 style="margin:0 0 12px;">📖 Answer Review</h3>
+        <div id="reviewList"></div>
+      </div>
+
+      <div class="branding-foot">
+        <strong>શાહરૂખખાન ચૌહાણ</strong><br/>
+        નઘાતપોર પ્રાથમિક શાળા • તા. ગરુડેશ્વર • જી. નર્મદા
+      </div>
+    </section>
+  </div>
+
+  <!-- CONFIRM START MODAL -->
+  <div id="startModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h3>શું તમે ટેસ્ટ શરૂ કરવા તૈયાર છો?</h3>
+      <p>કુલ 100 પ્રશ્નો • 60 મિનિટનો સમય. એકવાર વિકલ્પ પસંદ કર્યા પછી જવાબ બદલી શકાશે નહીં.</p>
+      <div class="modal-actions">
+        <button id="cancelStartBtn" class="btn btn-secondary" type="button">✕ પાછા જાઓ</button>
+        <button id="confirmStartBtn" class="btn btn-primary" type="button">✓ ટેસ્ટ શરૂ કરો</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBMIT CONFIRM MODAL -->
+  <div id="submitModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h3>ટેસ્ટ Submit કરવી છે?</h3>
+      <p id="submitSummaryText"></p>
+      <div class="modal-actions">
+        <button id="continueTestBtn" class="btn btn-secondary" type="button">↩ CONTINUE</button>
+        <button id="confirmSubmitBtn" class="btn btn-success" type="button">🏁 SUBMIT</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME MODAL -->
+  <div id="resumeModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h3>તમારી અગાઉની ટેસ્ટ મળી આવી છે.</h3>
+      <p>તમે જ્યાંથી છોડ્યું હતું ત્યાંથી ફરી શરૂ કરી શકો છો અથવા નવી ટેસ્ટ શરૂ કરી શકો છો.</p>
+      <div class="modal-actions">
+        <button id="newTestFromResumeBtn" class="btn btn-secondary" type="button">✕ START NEW</button>
+        <button id="resumeTestBtn" class="btn btn-primary" type="button">▶ RESUME TEST</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TEST_CONFIG = {
+      title: "TET-1 લક્ષ્યવેધ 2026",
+      subject: "ડી.એલ.એડ્. કોર્સ–1 (અ): એકમ–1 અને એકમ–4",
+      durationSeconds: 60 * 60,
+      marksPerQuestion: 1,
+      correctMarks: 1,
+      wrongMarks: 0,
+      unansweredMarks: 0,
+      negativeMarking: false,
+      sequentialMode: true,
+      testId: "tet1_lakshyavedh_2026_u1_u4_100mcq_60m"
+    };
+
+    const QUESTIONS = [
+  {
+    "originalNumber": 1,
+    "question": "આજના ટેક્નોલોજીના યુગમાં દુનિયા એકબીજાની સમીપ આવી રહી હોવા છતાં વ્યક્તિના એકાકીપણામાં વધારો થયો છે. આ સંદર્ભમાં કઈ બાબત અત્યંત આવશ્યક બની છે?",
+    "options": [
+      "બાહ્ય વાતાવરણને બદલવું",
+      "'સ્વ'ને ઓળખવું",
+      "ટેક્નોલોજીનો ત્યાગ કરવો",
+      "સમાજથી દૂર રહેવું"
+    ],
+    "answer": 1,
+    "explanation": "વ્યક્તિના જીવનને ઘડવામાં બાહ્ય વાતાવરણ કરતાં આંતરિક સુસજ્જતા વિશેષ જવાબદાર છે, તેથી એકાકીપણાના યુગમાં 'સ્વ'ને ઓળખવું જરૂરી છે."
+  },
+  {
+    "originalNumber": 2,
+    "question": "'સ્વ'ને વ્યક્તિત્વનું કેન્દ્રબિંદુ શા માટે માનવામાં આવે છે?",
+    "options": [
+      "કારણ કે તે બાહ્ય દેખાવ પર આધારિત છે",
+      "કારણ કે વ્યક્તિત્વનો વિકાસ 'સ્વ' પર નિર્ભર કરે છે",
+      "કારણ કે તે જન્મજાત અને સ્થિર હોય છે",
+      "કારણ કે તે ફક્ત શિક્ષકો દ્વારા ઘડાય છે"
+    ],
+    "answer": 1,
+    "explanation": "'સ્વ' એ વ્યક્તિનો આંતરિક સંસાર છે અને સમગ્ર વ્યક્તિત્વનો વિકાસ તેના પર નિર્ભર કરે છે."
+  },
+  {
+    "originalNumber": 3,
+    "question": "'સ્વ' એ કેવી પ્રક્રિયા છે?",
+    "options": [
+      "સરળ અને સ્થિર",
+      "જટિલ અને ગત્યાત્મક",
+      "ફક્ત શારીરિક",
+      "બાહ્ય અને અચળ"
+    ],
+    "answer": 1,
+    "explanation": "વ્યક્તિના અનુભવોના પરિણામે 'સ્વ' સતત વિકસતો રહે છે, તેથી તે જટિલ ગત્યાત્મક પ્રક્રિયા છે."
+  },
+  {
+    "originalNumber": 4,
+    "question": "“આપણે પોતાના વિશે શું વિચારીએ છીએ, બીજા લોકો આપણા વિશે શું વિચારે છે તથા આપણે શું થવા માગીએ છીએ — આ ત્રણેયની એક સમગ્ર તસવીરને 'સ્વ' કહેવાય.” આ વ્યાખ્યા કોણે આપી છે?",
+    "options": [
+      "કોલહોન",
+      "ક્રચ અને ક્રચફિલ્ડ",
+      "બર્ન્સ (Burns, 1980)",
+      "લૉરેન્સ કોહલબર્ગ"
+    ],
+    "answer": 2,
+    "explanation": "બર્ન્સે 'સ્વ'ને પોતાના વિચાર, બીજાના વિચાર અને ભવિષ્યની મહત્ત્વાકાંક્ષાના સમન્વય તરીકે વ્યાખ્યાયિત કર્યો છે."
+  },
+  {
+    "originalNumber": 5,
+    "question": "એક વિદ્યાર્થી વિચારે છે: “હું ગણિતમાં થોડો નબળો છું પણ મારે ઇજનેર બનવું છે.” બર્ન્સની વ્યાખ્યા મુજબ આમાં કયા બે પાસાં દેખાય છે?",
+    "options": [
+      "ફક્ત બીજા શું વિચારે છે તે",
+      "પોતાના વિશેનો વિચાર અને શું થવા માગે છે તે",
+      "ફક્ત ભૂતકાળના અનુભવો",
+      "નૈતિકતા અને સામાજિક કરાર"
+    ],
+    "answer": 1,
+    "explanation": "ગણિતમાં નબળા હોવું એ પોતાની જાત વિશેની સમજ છે અને ઇજનેર બનવું એ શું થવા માગે છે તે દર્શાવે છે."
+  },
+  {
+    "originalNumber": 6,
+    "question": "કોલહોન (1978) ની વ્યાખ્યા મુજબ સ્વ-ખ્યાલ (Self-concept) માં નીચેનામાંથી કઈ બાબતનો સમાવેશ થતો નથી?",
+    "options": [
+      "તમારા વિશેનું જ્ઞાન",
+      "તમારી અપેક્ષાઓ",
+      "તમારી જાત વિશેનું મૂલ્યાંકન",
+      "સમાજના કાયદાઓનું પાલન"
+    ],
+    "answer": 3,
+    "explanation": "કોલહોનના મતે સ્વ-ખ્યાલ એ માનસિક રૂપ છે, જેમાં જ્ઞાન, અપેક્ષાઓ અને સ્વ-મૂલ્યાંકન રહેલા છે."
+  },
+  {
+    "originalNumber": 7,
+    "question": "“વ્યક્તિ જે રૂપમાં પોતાની જાતને જુએ છે તે જ તેનો સ્વ છે.” આ વ્યાખ્યા કોની છે?",
+    "options": [
+      "બર્ન્સ",
+      "કોલહોન",
+      "ક્રચ અને ક્રચફિલ્ડ",
+      "જિન પિયાજે"
+    ],
+    "answer": 2,
+    "explanation": "ક્રચ અને ક્રચફિલ્ડના મતે વ્યક્તિની પોતાની જાત પ્રત્યેની દૃષ્ટિ જ તેનો 'સ્વ' છે."
+  },
+  {
+    "originalNumber": 8,
+    "question": "શાળામાં શિક્ષક માટે 'સ્વ'ને ઓળખવો શા માટે અનિવાર્ય છે?",
+    "options": [
+      "પગારવધારા માટે",
+      "બાળકોમાં અવલોકન અને અનુકરણનો ગુણ હોવાથી તેઓ શિક્ષકનું અનુકરણ કરે છે",
+      "શિક્ષકે માત્ર પાઠ્યપુસ્તક પૂરું કરવાનું હોય છે",
+      "પરીક્ષાના પ્રશ્નપત્ર કાઢવા માટે"
+    ],
+    "answer": 1,
+    "explanation": "શિક્ષક બાળકો માટે આદર્શ હોય છે અને સમાજમાં પરિવર્તન લાવે છે, તેથી તેણે પોતાની મર્યાદાઓ દૂર કરી વર્તન અનુકરણીય બનાવવું પડે છે."
+  },
+  {
+    "originalNumber": 9,
+    "question": "સ્વ-ઓળખની પ્રક્રિયાનું સ્વરૂપ કેવું હોય છે?",
+    "options": [
+      "વસ્તુલક્ષી",
+      "આત્મલક્ષી",
+      "યાંત્રિક",
+      "સામૂહિક"
+    ],
+    "answer": 1,
+    "explanation": "સ્વ-ઓળખ એ વ્યક્તિનું પોતાનું સ્વ-મૂલ્યાંકન છે, તેથી તેનું સ્વરૂપ આત્મલક્ષી હોય છે."
+  },
+  {
+    "originalNumber": 10,
+    "question": "સ્વ-ઓળખની પ્રક્રિયા ક્યારે દૂષિત બની જાય છે?",
+    "options": [
+      "જ્યારે તેમાં તટસ્થતા આવે",
+      "જ્યારે તેમાં દંભ કે આડંબર આવી જાય",
+      "જ્યારે તેમાં સાક્ષીભાવ હોય",
+      "જ્યારે કડક સમીક્ષા કરવામાં આવે"
+    ],
+    "answer": 1,
+    "explanation": "સ્વ-મૂલ્યાંકનમાં નિખાલસતા ન હોય અને દંભ કે આડંબર પ્રવેશે ત્યારે તે દૂષિત થઈ જાય છે."
+  },
+  {
+    "originalNumber": 11,
+    "question": "સ્વ-ઓળખને 'તલવારની ધાર પર ચાલવાની પ્રક્રિયા' શા માટે કહેવાય છે?",
+    "options": [
+      "તેમાં શારીરિક ઈજા થઈ શકે છે",
+      "પોતાને પોતાના 'સ્વ'થી દૂર કરી સર્વ પાસાંઓની તટસ્થ સમીક્ષા કરવી અઘરી છે",
+      "તે ફક્ત યોગીઓ જ કરી શકે છે",
+      "તેમાં ખૂબ પૈસા ખર્ચાય છે"
+    ],
+    "answer": 1,
+    "explanation": "પોતાની જાતથી અલિપ્ત થઈને નિષ્પક્ષ મૂલ્યાંકન કરવું કઠિન છે, પણ અશક્ય નથી."
+  },
+  {
+    "originalNumber": 12,
+    "question": "આપેલ સાહિત્ય મુજબ સ્વ-ઓળખનું ઉત્કૃષ્ટ ઉદાહરણ કોને ગણવામાં આવ્યા છે?",
+    "options": [
+      "સ્વામી વિવેકાનંદ",
+      "મહાત્મા ગાંધી (મો. ક. ગાંધી)",
+      "રવીન્દ્રનાથ ટાગોર",
+      "સરદાર પટેલ"
+    ],
+    "answer": 1,
+    "explanation": "ગાંધીજીની સત્યપ્રિયતા અને ન્યાયદર્શિતા સ્વ-ઓળખનું શ્રેષ્ઠ ઉદાહરણ છે."
+  },
+  {
+    "originalNumber": 13,
+    "question": "‘જ્યાં લગી આત્મા તત્ત્વ ચિંન્યો નહિ, ત્યાં લગી સાધના સર્વ જૂઠી.’ — આ પંક્તિ કયા કવિની છે?",
+    "options": [
+      "મીરાંબાઈ",
+      "અખો",
+      "નરસિંહ મહેતા",
+      "દયારામ"
+    ],
+    "answer": 2,
+    "explanation": "ભારતીય સંદર્ભમાં આત્મસાક્ષાત્કાર અને સ્વ-પ્રતીતિના મહત્ત્વ માટે નરસિંહ મહેતાની આ પંક્તિ જાણીતી છે."
+  },
+  {
+    "originalNumber": 14,
+    "question": "‘આત્મદીપો ભવઃ’ સૂત્રનો સાચો અર્થ શું થાય?",
+    "options": [
+      "બીજાના પ્રકાશમાં ચાલો",
+      "પોતાના દીવા (માર્ગદર્શક) પોતે બનો",
+      "અંધકારમાં ધ્યાન ધરો",
+      "ગુરુ વિના જ્ઞાન શક્ય નથી"
+    ],
+    "answer": 1,
+    "explanation": "સ્વ-જાગૃતિ અને સ્વ-અવલંબન દ્વારા પોતાનો માર્ગ પોતે શોધવાનો સંદેશ આ સૂત્ર આપે છે."
+  },
+  {
+    "originalNumber": 15,
+    "question": "સ્વ-પૃથક્કરણ (Self-Analysis) ના સામાન્ય રીતે કેટલા સોપાનો છે?",
+    "options": [
+      "૨",
+      "૩",
+      "૪",
+      "૫"
+    ],
+    "answer": 1,
+    "explanation": "સ્વ-પૃથક્કરણના ૩ સોપાનો છે: આત્મનિરીક્ષણ, આત્મસાક્ષાત્કાર અને આત્મનિરૂપણ."
+  },
+  {
+    "originalNumber": 16,
+    "question": "સ્વ-પૃથક્કરણનો સાચો ક્રમ કયો છે?",
+    "options": [
+      "આત્મનિરૂપણ → આત્મનિરીક્ષણ → આત્મસાક્ષાત્કાર",
+      "આત્મસાક્ષાત્કાર → આત્મનિરીક્ષણ → આત્મનિરૂપણ",
+      "આત્મનિરીક્ષણ → આત્મસાક્ષાત્કાર → આત્મનિરૂપણ",
+      "આત્મનિરીક્ષણ → આત્મનિરૂપણ → આત્મસાક્ષાત્કાર"
+    ],
+    "answer": 2,
+    "explanation": "પહેલા જાતનું નિરીક્ષણ, પછી સાચી ઓળખ (સાક્ષાત્કાર) અને અંતે સબળાં પાસાંઓનું પ્રદર્શન (નિરૂપણ)."
+  },
+  {
+    "originalNumber": 17,
+    "question": "આત્મનિરીક્ષણ (Self-Introspection) કેટલી રીતે થઈ શકે છે?",
+    "options": [
+      "૨",
+      "૩",
+      "૪",
+      "૬"
+    ],
+    "answer": 2,
+    "explanation": "આત્મનિરીક્ષણ ૪ રીતે થાય છે: ધ્યાન/એકાગ્રતા, રોજનીશી, ક્રમ-માપદંડ અને પ્રસંગનોંધ."
+  },
+  {
+    "originalNumber": 18,
+    "question": "મૌન દ્વારા પોતાની અંદર ડોકિયું કરી ચિંતન, મનન અને નિદિધ્યાસન કરવાથી શું થાય છે?",
+    "options": [
+      "સ્મૃતિનો નાશ થાય છે",
+      "સુષુપ્ત શક્તિઓ જાગૃત થાય છે",
+      "ફક્ત ઊંઘ આવે છે",
+      "બાહ્ય દબાણ વધે છે"
+    ],
+    "answer": 1,
+    "explanation": "ધ્યાન કે એકાગ્રતા દ્વારા આંતરિક ચિંતન કરવાથી વ્યક્તિમાં રહેલી સુષુપ્ત શક્તિઓ બહાર આવે છે."
+  },
+  {
+    "originalNumber": 19,
+    "question": "રોજનીશી દ્વારા (Diary Writing) આત્મનિરીક્ષણની મુખ્ય મર્યાદા કઈ છે?",
+    "options": [
+      "તેમાં ખૂબ ખર્ચ થાય છે",
+      "સ્મૃતિના અભાવે ઘટનાઓ ભૂલાઈ શકે છે અને અચેતન મનની ઇચ્છાઓ જાણી શકાતી નથી",
+      "તેમાં ફક્ત સારી વાતો જ લખાય છે",
+      "શિક્ષકો તે વાપરી શકતા નથી"
+    ],
+    "answer": 1,
+    "explanation": "રોજનીશી સભાન સ્મૃતિ પર આધારિત હોવાથી ભૂલી જવાયેલી ઘટનાઓ અને અચેતન મનના ભાવો તેમાં આવતા નથી."
+  },
+  {
+    "originalNumber": 20,
+    "question": "એક શિક્ષક પોતાના વ્યક્તિત્વના લક્ષણોની યાદી સામે પંચબિંદુ માપદંડમાં જાતને મૂકીને મૂલ્યાંકન કરે છે. આ કઈ પદ્ધતિ છે?",
+    "options": [
+      "રોજનીશી",
+      "પ્રસંગનોંધ",
+      "ક્રમ-માપદંડ (Rating Scale)",
+      "ધ્યાન"
+    ],
+    "answer": 2,
+    "explanation": "ત્રિબિંદુ કે પંચબિંદુ માપદંડમાં જાતને મૂકીને મૂલ્યાંકન કરવાની આ ઓછી આત્મલક્ષિતા ધરાવતી ચોક્કસ પદ્ધતિ છે."
+  },
+  {
+    "originalNumber": 21,
+    "question": "આત્મનિરીક્ષણની કઈ પદ્ધતિ સૌથી ઓછી આત્મલક્ષિતા ધરાવતી ચોક્કસ પદ્ધતિ ગણાય છે?",
+    "options": [
+      "ધ્યાન",
+      "રોજનીશી",
+      "ક્રમ-માપદંડ",
+      "પ્રસંગનોંધ"
+    ],
+    "answer": 2,
+    "explanation": "નિશ્ચિત બિંદુઓ પર મૂલ્યાંકન થતું હોવાથી ક્રમ-માપદંડમાં આત્મલક્ષિતા ઓછી રહે છે."
+  },
+  {
+    "originalNumber": 22,
+    "question": "જીવનની સૌથી 'સુખદ ઘટના', 'યાદગાર પ્રસંગ' કે 'કરુણ પ્રસંગ' નોંધીને વ્યક્તિત્વના પાસાં જાણવાની પદ્ધતિ કઈ?",
+    "options": [
+      "રોજનીશી",
+      "પ્રસંગનોંધ",
+      "અભિપ્રાયાવલી",
+      "ક્રમ-માપદંડ"
+    ],
+    "answer": 1,
+    "explanation": "વિશિષ્ટ પ્રસંગોની નોંધ પરથી વ્યક્તિના પ્રતિભાવ અને વ્યક્તિત્વના પાસાં જાણી શકાય છે."
+  },
+  {
+    "originalNumber": 23,
+    "question": "નીચેનામાંથી કયું લક્ષણ 'આત્મસાક્ષાત્કાર' (Self-realization) નું નથી?",
+    "options": [
+      "હકારાત્મક દૃષ્ટિબિંદુ",
+      "પરિવર્તનની પ્રક્રિયાનો ભાગ બનવું",
+      "પડકારોથી ભાગી જવું",
+      "પહેલ કરવામાં અગ્રેસર રહેવું"
+    ],
+    "answer": 2,
+    "explanation": "આત્મસાક્ષાત્કાર ધરાવતી વ્યક્તિ પડકારો ઝીલવાની તૈયારી રાખે છે, તેનાથી ભાગતી નથી."
+  },
+  {
+    "originalNumber": 24,
+    "question": "આત્મસાક્ષાત્કાર માટેની મુખ્ય સહાયક પ્રવૃત્તિઓ કઈ છે?",
+    "options": [
+      "રમતગમત અને સંગીત",
+      "યોગ અને ચિંતન",
+      "પ્રવાસ અને ફોટોગ્રાફી",
+      "વાચન અને લેખન"
+    ],
+    "answer": 1,
+    "explanation": "સતત આત્મનિરીક્ષણ સાથે યોગ અને ચિંતન આત્મસાક્ષાત્કારમાં સહાયક બને છે."
+  },
+  {
+    "originalNumber": 25,
+    "question": "પોતાનાં સબળાં પાસાંઓનો સદુપયોગ કરી મહત્તમ શક્તિઓનું વર્તન કે કાર્યો દ્વારા પ્રદર્શન કરવું તેને શું કહેવાય?",
+    "options": [
+      "આત્મનિરીક્ષણ",
+      "આત્મસાક્ષાત્કાર",
+      "આત્મનિરૂપણ / આત્માભિવ્યક્તિ",
+      "અભિપ્રાયાવલી"
+    ],
+    "answer": 2,
+    "explanation": "આત્મસાક્ષાત્કાર પછીની અવસ્થા, જ્યાં વ્યક્તિ પોતાની શક્તિઓને કાર્યરૂપે વ્યક્ત કરે છે."
+  },
+  {
+    "originalNumber": 26,
+    "question": "અભિપ્રાયાવલી (Opinionnaire) એ કેવા પ્રકારનું ઉપકરણ છે?",
+    "options": [
+      "આત્મલક્ષી અને પૂર્વગ્રહયુક્ત",
+      "અનાત્મલક્ષી અને પૂર્વગ્રહરહિત",
+      "ફક્ત મૌખિક",
+      "ફક્ત બાળકો માટેનું"
+    ],
+    "answer": 1,
+    "explanation": "તેમાં વિધાનો સામે માપદંડથી અભિપ્રાય લેવાતા હોવાથી તે અનાત્મલક્ષી અને પૂર્વગ્રહરહિત છે."
+  },
+  {
+    "originalNumber": 27,
+    "question": "અભિપ્રાયાવલીમાં 'સંમત-અસંમત' માટેના પંચબિંદુ માપદંડમાં કયો વિકલ્પ વચ્ચે (તટસ્થ સ્થાને) આવે છે?",
+    "options": [
+      "સંમત",
+      "તટસ્થ",
+      "અસંમત",
+      "આંશિક"
+    ],
+    "answer": 1,
+    "explanation": "પંચબિંદુ માપદંડ: સૌથી સંમત, સંમત, તટસ્થ, અસંમત, સૌથી અસંમત."
+  },
+  {
+    "originalNumber": 28,
+    "question": "અભિપ્રાયાવલીમાં પ્રમાણ માપવા માટે કયા પંચબિંદુનો ઉપયોગ થાય છે?",
+    "options": [
+      "ખૂબ સારું, સારું, મધ્યમ, ખરાબ, ખૂબ ખરાબ",
+      "હંમેશાં, વારંવાર, ક્યારેક, આંશિક, ક્યારેક નહીં",
+      "હા, ના, કદાચ, ખબર નથી, કહી શકાય નહીં",
+      "૧ થી ૫ આંકડા"
+    ],
+    "answer": 1,
+    "explanation": "વર્તન કે ટેવનું પ્રમાણ માપવા આ પાંચ બિંદુઓ વપરાય છે."
+  },
+  {
+    "originalNumber": 29,
+    "question": "જો કોઈ શિક્ષક પોતાની મર્યાદાઓ જાણ્યા પછી તેને સુધારવા પ્રયત્ન કરે, તો તે 'સ્વ-ઓળખ'ના કયા તત્ત્વને દર્શાવે છે?",
+    "options": [
+      "આત્મસુધારણા",
+      "દંભ",
+      "પરાવલંબન",
+      "અહંકાર"
+    ],
+    "answer": 0,
+    "explanation": "સ્વ-ઓળખમાં આત્મવિશ્વાસની સાથે આત્મસુધારણા માટે પ્રયત્નશીલ બનવાનો સમાવેશ થાય છે."
+  },
+  {
+    "originalNumber": 30,
+    "question": "વિદ્યાર્થી માટે સ્વ-ઓળખ શા માટે જરૂરી છે?",
+    "options": [
+      "પોતાની ક્ષમતા, રુચિ અને યોગ્યતા જાણી જીવનના ધ્યેયો સિદ્ધ કરવા",
+      "શિક્ષકની ભૂલો કાઢવા",
+      "ફક્ત પરીક્ષામાં પ્રથમ આવવા",
+      "મિત્રો પર પ્રભાવ પાડવા"
+    ],
+    "answer": 0,
+    "explanation": "સ્વ-ઓળખ વિદ્યાર્થીને યોગ્ય દિશામાં આગળ વધવામાં મદદ કરે છે."
+  },
+  {
+    "originalNumber": 31,
+    "question": "નીચેનામાંથી કયું જોડકું ખોટું છે?",
+    "options": [
+      "આત્મનિરીક્ષણ – પ્રથમ સોપાન",
+      "આત્મસાક્ષાત્કાર – યોગ અને ચિંતન",
+      "આત્મનિરૂપણ – શક્તિઓનું પ્રદર્શન",
+      "રોજનીશી – અનાત્મલક્ષી ઉપકરણ"
+    ],
+    "answer": 3,
+    "explanation": "અનાત્મલક્ષી ઉપકરણ 'અભિપ્રાયાવલી' છે, રોજનીશી નહીં."
+  },
+  {
+    "originalNumber": 32,
+    "question": "એક વ્યક્તિ દરરોજ રાત્રે પોતાની ભૂલો અને સારા કાર્યોની નિખાલસ નોંધ રાખે છે, પણ છ મહિના જૂની એક ઘટના તેને યાદ ન હોવાથી નોંધી શકી ન હતી. આ કઈ પદ્ધતિની મર્યાદા છે?",
+    "options": [
+      "ક્રમ-માપદંડ",
+      "રોજનીશી",
+      "અભિપ્રાયાવલી",
+      "પ્રસંગનોંધ"
+    ],
+    "answer": 1,
+    "explanation": "સ્મૃતિના અભાવે ઘટનાઓ ભૂલાઈ જવી એ રોજનીશીની મર્યાદા છે."
+  },
+  {
+    "originalNumber": 33,
+    "question": "'સ્વ-ઓળખ'ને વિશ્વસનીય બનાવવા માટે કયો ગુણ જરૂરી છે?",
+    "options": [
+      "પક્ષપાત",
+      "આડંબર",
+      "બિનઅસંગતતા, તટસ્થતા અને સાક્ષીભાવ",
+      "બીજાની ટીકા કરવી"
+    ],
+    "answer": 2,
+    "explanation": "તટસ્થતા અને સાક્ષીભાવ વગર સાચું સ્વ-મૂલ્યાંકન શક્ય નથી."
+  },
+  {
+    "originalNumber": 34,
+    "question": "પ્રાચીન ભારતીય સૂત્ર 'આત્માનં વિજાનીયાત્' નો અંગ્રેજી પર્યાય કયો છે?",
+    "options": [
+      "Work is worship",
+      "Know thyself",
+      "Do or die",
+      "Truth is God"
+    ],
+    "answer": 1,
+    "explanation": "'આત્માનં વિજાનીયાત્' એટલે પોતાની જાતને ઓળખો (Know thyself)."
+  },
+  {
+    "originalNumber": 35,
+    "question": "'વ્યક્તિના જીવનને ઘડવામાં બાહ્ય વાતાવરણ કરતાં ________ વિશેષ જવાબદાર છે.'",
+    "options": [
+      "સંપત્તિ",
+      "આંતરિક સુસજ્જતા",
+      "ભૌગોલિક સ્થિતિ",
+      "ફક્ત શાળાનું મકાન"
+    ],
+    "answer": 1,
+    "explanation": "પ્રસ્તાવના મુજબ વ્યક્તિની આંતરિક સુસજ્જતા તેના જીવનઘડતરમાં વિશેષ ભૂમિકા ભજવે છે."
+  },
+  {
+    "originalNumber": 36,
+    "question": "નૈતિકતાની સાચી વ્યાખ્યા કઈ છે?",
+    "options": [
+      "સજાના ડરથી નિયમ પાળવો",
+      "કોઈની શેહશરમ, ધાક કે બળજબરી વગર કર્તવ્ય બજાવવું અને સમાજકલ્યાણ માટે અંગત લાભનું બલિદાન આપવું",
+      "ફક્ત પોતાના ફાયદા માટે કાર્ય કરવું",
+      "બીજાને ખુશ કરવા માટે ખોટું બોલવું"
+    ],
+    "answer": 1,
+    "explanation": "અંતરાત્માને હિતકારક અને કલ્યાણકારી લાગે તે કાર્ય સ્વેચ્છાએ કરવું તે નૈતિકતા છે."
+  },
+  {
+    "originalNumber": 37,
+    "question": "જે વ્યક્તિમાં નૈતિક વિકાસનો અભાવ હોય તેનામાં શું વિકસે છે?",
+    "options": [
+      "આત્મસાક્ષાત્કાર",
+      "સામાજિક અપરાધશીલતા",
+      "સહનશીલતા",
+      "કર્તવ્યની ભાવના"
+    ],
+    "answer": 1,
+    "explanation": "નૈતિકતાના અભાવે વ્યક્તિ સામાજિક નિયમો તોડે છે અને અપરાધશીલતા વિકસે છે."
+  },
+  {
+    "originalNumber": 38,
+    "question": "'નૈતિકતા સામાજિક હોય છે' — આ વિધાનનો શું અર્થ થાય?",
+    "options": [
+      "બધા સમાજોમાં નૈતિકતાના નિયમો કાયમ સરખા રહે છે",
+      "સમાજ બદલાતાં નૈતિકતાના લક્ષણો બદલાય છે",
+      "નૈતિકતાને સમાજ સાથે કોઈ સંબંધ નથી",
+      "નૈતિકતા ફક્ત ધર્મ પર આધારિત છે"
+    ],
+    "answer": 1,
+    "explanation": "દેશ, કાળ અને સમાજ અનુસાર નૈતિક મૂલ્યોમાં પરિવર્તન જોવા મળે છે."
+  },
+  {
+    "originalNumber": 39,
+    "question": "નીચેનામાંથી કઈ બાબત નૈતિક વ્યક્તિની 'જરૂરિયાત'માં આવતી નથી?",
+    "options": [
+      "દૃઢ સંકલ્પબળ",
+      "સંયમ",
+      "સ્વાર્થવૃત્તિ",
+      "સદ્ભાવના"
+    ],
+    "answer": 2,
+    "explanation": "દૃઢ સંકલ્પબળ, કર્તવ્યની ભાવના, સદ્ભાવના, સંયમ અને જાગૃતતા એ નૈતિકતાની જરૂરિયાતો છે."
+  },
+  {
+    "originalNumber": 40,
+    "question": "લૉરેન્સ કોહલબર્ગે કોના સિદ્ધાંતના આધારે નૈતિક વિકાસ પર કાર્ય શરૂ કર્યું?",
+    "options": [
+      "સિગ્મંડ ફ્રોઇડ",
+      "જિન પિયાજે (Jean Piaget)",
+      "વાયગોત્સ્કી",
+      "થોર્નડાઈક"
+    ],
+    "answer": 1,
+    "explanation": "મૂળ સ્વિસ મનોવિજ્ઞાની જિન પિયાજેના સિદ્ધાંતના આધારે કોહલબર્ગે ઈ.સ. ૧૯૫૮માં કાર્ય શરૂ કર્યું."
+  },
+  {
+    "originalNumber": 41,
+    "question": "લૉરેન્સ કોહલબર્ગે નૈતિક વિકાસ પરનું કાર્ય કયા વર્ષમાં શરૂ કર્યું?",
+    "options": [
+      "૧૯૫૦",
+      "૧૯૫૮",
+      "૧૯૭૮",
+      "૧૯૮૦"
+    ],
+    "answer": 1,
+    "explanation": "કોહલબર્ગે ઈ.સ. ૧૯૫૮માં નૈતિક વિકાસનો સિદ્ધાંત વિકસાવવાની શરૂઆત કરી."
+  },
+  {
+    "originalNumber": 42,
+    "question": "કોહલબર્ગના મતે નૈતિક વિકાસ સામાન્યપણે કોની સાથે સંબંધિત છે?",
+    "options": [
+      "સંપત્તિ",
+      "ન્યાય (Justice)",
+      "ભય",
+      "પરંપરા"
+    ],
+    "answer": 1,
+    "explanation": "કોહલબર્ગના મતે નૈતિક વિકાસ ન્યાય સાથે સંબંધિત છે અને તે જીવનકાળ દરમિયાન ચાલુ રહે છે."
+  },
+  {
+    "originalNumber": 43,
+    "question": "કોહલબર્ગે નૈતિક વિકાસના કેટલા સ્તર અને કેટલા તબક્કા આપ્યા છે?",
+    "options": [
+      "૨ સ્તર અને ૪ તબક્કા",
+      "૩ સ્તર અને ૬ તબક્કા",
+      "૪ સ્તર અને ૮ તબક્કા",
+      "૩ સ્તર અને ૯ તબક્કા"
+    ],
+    "answer": 1,
+    "explanation": "પ્રત્યેક સ્તરમાં ૨ તબક્કા મુજબ કુલ ૩ સ્તર અને ૬ તબક્કા છે."
+  },
+  {
+    "originalNumber": 44,
+    "question": "“જો હું શાળામાંથી ભાગી જઈશ તો સાહેબ મને સજા કરશે.” — આ વિચાર કોહલબર્ગના કયા તબક્કાને દર્શાવે છે?",
+    "options": [
+      "તબક્કો ૧: આજ્ઞાકારી અને સજા અભિગમ",
+      "તબક્કો ૨: સ્વાર્થ આધારિત અભિગમ",
+      "તબક્કો ૩: આંતરવૈયક્તિક સમજૂતી",
+      "તબક્કો ૪: સામાજિક વ્યવસ્થા જાળવણી"
+    ],
+    "answer": 0,
+    "explanation": "સજાના ડરથી ખોટું કામ ન કરવું એ પૂર્વ-પરંપરાગત સ્તરનો પ્રથમ તબક્કો છે."
+  },
+  {
+    "originalNumber": 45,
+    "question": "એક બાળક પિતા પાસેથી ચોકલેટ મળવાના પ્રલોભનથી ગૃહકાર્ય પૂરું કરે છે. આ કયું સ્તર અને તબક્કો છે?",
+    "options": [
+      "પૂર્વ-પરંપરાગત – તબક્કો ૨ (સ્વાર્થ આધારિત અભિગમ)",
+      "પરંપરાગત – તબક્કો ૩",
+      "પરંપરાગત – તબક્કો ૪",
+      "ઉત્તર-પરંપરાગત – તબક્કો ૫"
+    ],
+    "answer": 0,
+    "explanation": "પોતાના રસ, ફાયદા કે પ્રલોભનને ધ્યાનમાં રાખી કાર્ય કરવું એ સ્વાર્થ આધારિત અભિગમ છે."
+  },
+  {
+    "originalNumber": 46,
+    "question": "“હું મારા મિત્રની મદદ કરીશ તો બધા મને 'સારો છોકરો' કહેશે.” — આ કયા તબક્કાનું ઉદાહરણ છે?",
+    "options": [
+      "તબક્કો ૧",
+      "તબક્કો ૨",
+      "તબક્કો ૩ (આંતરવૈયક્તિક સમજૂતી અને સંવાદિતા અભિગમ)",
+      "તબક્કો ૬"
+    ],
+    "answer": 2,
+    "explanation": "સમાજમાં સારા દેખાવા માટે નિયમોનો સ્વીકાર કરવો એ તબક્કો ૩ છે."
+  },
+  {
+    "originalNumber": 47,
+    "question": "“ટ્રાફિક સિગ્નલ તોડવું ગુનો છે, ભલે રસ્તો ખાલી હોય તો પણ કાયદાનું પાલન કરવું જ જોઈએ.” — આ વિચાર કયા તબક્કાનો છે?",
+    "options": [
+      "તબક્કો ૨",
+      "તબક્કો ૩",
+      "તબક્કો ૪ (અધિકાર અને સામાજિક વ્યવસ્થા જાળવણી અભિગમ)",
+      "તબક્કો ૫"
+    ],
+    "answer": 2,
+    "explanation": "કાયદાના પાલન દ્વારા સામાજિક વ્યવસ્થા જાળવવી એ પરંપરાગત સ્તરનો ચોથો તબક્કો છે."
+  },
+  {
+    "originalNumber": 48,
+    "question": "લોકશાહી સરકાર કોહલબર્ગના કયા નૈતિક તબક્કા પર આધારિત છે?",
+    "options": [
+      "તબક્કો ૩",
+      "તબક્કો ૪",
+      "તબક્કો ૫ (સામાજિક કરાર અભિગમ)",
+      "તબક્કો ૧"
+    ],
+    "answer": 2,
+    "explanation": "નિયમો અને કાયદાને 'સામાજિક કરાર' ગણવા એ તબક્કો ૫ છે, જેના પર લોકશાહી ટકેલી છે."
+  },
+  {
+    "originalNumber": 49,
+    "question": "સજાના ડરથી કે લોકલાજથી નહીં, પરંતુ 'કાર્ય સાચું છે એટલે કરવું' — આ કયો તબક્કો છે?",
+    "options": [
+      "તબક્કો ૪",
+      "તબક્કો ૫",
+      "તબક્કો ૬ (સાર્વત્રિક નૈતિક સિદ્ધાંતો)",
+      "તબક્કો ૩"
+    ],
+    "answer": 2,
+    "explanation": "અમૂર્ત તર્ક અને સાર્વત્રિક ન્યાય/માનવતાના સિદ્ધાંત પર નિર્ણય લેવો એ સર્વોચ્ચ તબક્કો છે."
+  },
+  {
+    "originalNumber": 50,
+    "question": "કેરોલ ગીલીગન (Carol Gilligan) કોના વિદ્યાર્થી હતા?",
+    "options": [
+      "જિન પિયાજે",
+      "લૉરેન્સ કોહલબર્ગ",
+      "વાયગોત્સ્કી",
+      "બ્રુનર"
+    ],
+    "answer": 1,
+    "explanation": "કેરોલ ગીલીગન અમેરિકન નીતિશાસ્ત્રી અને મનોવિજ્ઞાની હતા તથા કોહલબર્ગના વિદ્યાર્થી હતા."
+  },
+  {
+    "originalNumber": 51,
+    "question": "કેરોલ ગીલીગને કોહલબર્ગના સિદ્ધાંતથી વિપરીત કયો સિદ્ધાંત વિકસાવ્યો?",
+    "options": [
+      "સામાજિક કરારનો સિદ્ધાંત",
+      "કાળજી નીતિશાસ્ત્ર (Ethics of Care)",
+      "મનોવિશ્લેષણનો સિદ્ધાંત",
+      "વર્તનવાદનો સિદ્ધાંત"
+    ],
+    "answer": 1,
+    "explanation": "તેમણે ન્યાય કરતાં સંભાળ, જવાબદારી અને સંબંધો પર આધારિત 'કાળજી નીતિશાસ્ત્ર' આપ્યું."
+  },
+  {
+    "originalNumber": 52,
+    "question": "કેરોલ ગીલીગનનો 'Ethics of Care' સિદ્ધાંત કયા પ્રશ્નના ઉત્તર દ્વારા પ્રગટ થાય છે?",
+    "options": [
+      "“સજા કેટલી મળશે?” થી “ફાયદો શું?”",
+      "“આ માત્ર શું છે?” થી “કેવી રીતે પ્રતિચાર પાઠવવો?”",
+      "“કાયદો શું કહે છે?” થી “પોલીસ શું કરશે?”",
+      "“હું કોણ છું?” થી “મારે શું બનવું છે?”"
+    ],
+    "answer": 1,
+    "explanation": "આ સિદ્ધાંત વૈશ્વિક ધોરણે સમસ્યાગ્રસ્તો પ્રત્યે કાળજી રાખવા અને યોગ્ય પ્રતિચાર પાઠવવાની વાત કરે છે."
+  },
+  {
+    "originalNumber": 53,
+    "question": "નૈતિક વિચારશક્તિમાં સાંસ્કૃતિક તફાવતો શાના કારણે ઉદ્ભવે છે?",
+    "options": [
+      "ફક્ત હવામાનને કારણે",
+      "ઇતિહાસ, નેતૃત્વ, ધાર્મિક માન્યતા, શાંતિ-યુદ્ધના અનુભવો અને સ્રોતોની વહેંચણી",
+      "ફક્ત ભાષાને કારણે",
+      "ફક્ત વસ્તીને કારણે"
+    ],
+    "answer": 1,
+    "explanation": "આ તમામ સામાજિક-સાંસ્કૃતિક પરિબળો નૈતિક તર્કને પ્રભાવિત કરે છે."
+  },
+  {
+    "originalNumber": 54,
+    "question": "નૈતિક તર્કમાં સાંસ્કૃતિક તફાવતો કયા સ્તરે જોવા મળે છે?",
+    "options": [
+      "ફક્ત બે દેશો વચ્ચે",
+      "દેશ, શાળાઓ, સમુદાયો, કંપનીઓ અને પરિવારો વચ્ચે પણ",
+      "ફક્ત પ્રાચીન સમયમાં",
+      "ફક્ત ગામડાં અને શહેર વચ્ચે"
+    ],
+    "answer": 1,
+    "explanation": "સાંસ્કૃતિક તફાવતો માત્ર દેશ પૂરતા મર્યાદિત નથી, દરેક નાના-મોટા સમૂહમાં જોવા મળે છે."
+  },
+  {
+    "originalNumber": 55,
+    "question": "'આંતરવૈયક્તિક સમજૂતી' અને 'સામાજિક વ્યવસ્થા જાળવણી' — આ બંને તબક્કા કોહલબર્ગના કયા સ્તરમાં આવે છે?",
+    "options": [
+      "પૂર્વ-પરંપરાગત સ્તર",
+      "પરંપરાગત સ્તર",
+      "ઉત્તર-પરંપરાગત સ્તર",
+      "પ્રારંભિક સ્તર"
+    ],
+    "answer": 1,
+    "explanation": "તબક્કો ૩ અને ૪ પરંપરાગત (Conventional) સ્તરના ભાગ છે."
+  },
+  {
+    "originalNumber": 56,
+    "question": "જો કોઈ વ્યક્તિ માનવજીવન બચાવવા માટે જૂનો કાયદો બદલવાની વાત કરે, તો તે કોહલબર્ગના કયા સ્તરે વિચારી રહી છે?",
+    "options": [
+      "પૂર્વ-પરંપરાગત",
+      "પરંપરાગત",
+      "ઉત્તર-પરંપરાગત",
+      "અનૈતિક"
+    ],
+    "answer": 2,
+    "explanation": "કાયદાને સ્થિર ન માનીને સામાજિક હિત કે સાર્વત્રિક ન્યાય માટે બદલવો એ ઉત્તર-પરંપરાગત સ્તર છે."
+  },
+  {
+    "originalNumber": 57,
+    "question": "'પૂર્વ-પરંપરાગત સ્તર'માં બાળકના નૈતિક નિર્ણયોનો મુખ્ય આધાર શું હોય છે?",
+    "options": [
+      "સજા અને પ્રલોભન (બાહ્ય પરિણામ)",
+      "દેશના બંધારણની સમજ",
+      "આંતરરાષ્ટ્રીય માનવઅધિકારો",
+      "અંતરાત્માનો અવાજ"
+    ],
+    "answer": 0,
+    "explanation": "તબક્કો ૧ સજાના ડર પર અને તબક્કો ૨ અંગત ફાયદા/પ્રલોભન પર આધારિત છે."
+  },
+  {
+    "originalNumber": 58,
+    "question": "નીચેનામાંથી કોહલબર્ગના સિદ્ધાંત વિશે કયું વિધાન અસત્ય છે?",
+    "options": [
+      "તે પિયાજેના સિદ્ધાંત પર આધારિત છે",
+      "તે ન્યાય સાથે સંબંધિત છે",
+      "તેમાં ૩ સ્તર અને ૬ તબક્કા છે",
+      "તે બાળપણમાં જ પૂર્ણ થઈ જાય છે"
+    ],
+    "answer": 3,
+    "explanation": "કોહલબર્ગના મતે નૈતિક વિકાસ સમગ્ર જીવનકાળ દરમિયાન ચાલુ રહે છે."
+  },
+  {
+    "originalNumber": 59,
+    "question": "'કૃતજ્ઞતા' અને 'આદર્શ વ્યક્તિ'ની સમજ કોહલબર્ગના કયા તબક્કામાં વિકસે છે?",
+    "options": [
+      "તબક્કો ૧",
+      "તબક્કો ૨",
+      "તબક્કો ૩",
+      "તબક્કો ૬"
+    ],
+    "answer": 2,
+    "explanation": "આંતરવૈયક્તિક સમજૂતી અને સંવાદિતા અભિગમમાં અન્ય પ્રત્યે આદરભાવ અને કૃતજ્ઞતા વિકસે છે."
+  },
+  {
+    "originalNumber": 60,
+    "question": "કેરોલ ગીલીગને નૈતિક નિર્ણયોમાં કઈ ત્રણ બાબતોને મહત્ત્વ આપ્યું છે?",
+    "options": [
+      "સજા, ભય અને કાયદો",
+      "સંભાળ, જવાબદારી અને સંબંધો",
+      "સ્વાર્થ, પ્રલોભન અને નફો",
+      "તર્ક, ગણિત અને વિજ્ઞાન"
+    ],
+    "answer": 1,
+    "explanation": "Ethics of Care માં વ્યક્તિગત સંબંધો, સંભાળ અને પરસ્પર જવાબદારી કેન્દ્રસ્થાને છે."
+  },
+  {
+    "originalNumber": 61,
+    "question": "કોહલબર્ગ અને કેરોલ ગીલીગન વચ્ચેનો મુખ્ય વૈચારિક તફાવત કયો છે?",
+    "options": [
+      "કોહલબર્ગે 'સજા' અને ગીલીગને 'કાયદા' પર ભાર મૂક્યો",
+      "કોહલબર્ગે 'ન્યાય' અને ગીલીગને 'કાળજી/સંભાળ' પર ભાર મૂક્યો",
+      "બંનેના સિદ્ધાંત બિલકુલ સરખા છે",
+      "ગીલીગને ફક્ત પ્રાણીઓનો અભ્યાસ કર્યો"
+    ],
+    "answer": 1,
+    "explanation": "કોહલબર્ગ ન્યાયકેન્દ્રી તર્ક આપે છે જ્યારે ગીલીગન કાળજીકેન્દ્રી (Ethics of Care) અભિગમ આપે છે."
+  },
+  {
+    "originalNumber": 62,
+    "question": "'શુદ્ધ વ્યવહાર, વિનય, સૌ પ્રત્યે આદર, ન્યાયી વર્તન અને સહનશીલતા' — આ શું છે?",
+    "options": [
+      "આત્મનિરીક્ષણની પદ્ધતિઓ",
+      "નૈતિક વ્યક્તિનાં લક્ષણો",
+      "અધ્યયન મુશ્કેલીઓ",
+      "સ્મૃતિના પ્રકારો"
+    ],
+    "answer": 1,
+    "explanation": "આ બધા જ ગુણો નૈતિક વિકાસ પામેલી વ્યક્તિના વર્તનમાં દેખાય છે."
+  },
+  {
+    "originalNumber": 63,
+    "question": "જો કોઈ વ્યક્તિ પોતાની ભૂલ સ્વીકારીને સાચું બોલે, ભલે તેને નુકસાન થાય — તો તેમાં શું પ્રદર્શિત થાય છે?",
+    "options": [
+      "સ્વાર્થ આધારિત અભિગમ",
+      "નૈતિકતા અને સત્યપ્રિયતા",
+      "દંભ",
+      "અપરાધશીલતા"
+    ],
+    "answer": 1,
+    "explanation": "અંગત લાભના બલિદાન સાથે અંતરાત્મા મુજબ સાચું બોલવું એ નૈતિકતા છે."
+  },
+  {
+    "originalNumber": 64,
+    "question": "તબક્કો ૫ અને તબક્કો ૬ વચ્ચેનો સૂક્ષ્મ તફાવત શું છે?",
+    "options": [
+      "તબક્કો ૫ સજા પર અને ૬ પ્રલોભન પર આધારિત છે",
+      "તબક્કો ૫ 'સામાજિક કરાર' પર અને ૬ 'સાર્વત્રિક નૈતિક સિદ્ધાંતો' (અમૂર્ત તર્ક) પર આધારિત છે",
+      "બંનેમાં કોઈ તફાવત નથી",
+      "તબક્કો ૫ બાળકો માટે અને ૬ શિક્ષકો માટે છે"
+    ],
+    "answer": 1,
+    "explanation": "તબક્કો ૫ બહુમતી/કરારથી બનેલા નિયમો જુએ છે, જ્યારે તબક્કો ૬ અમૂર્ત સાર્વત્રિક ન્યાય જુએ છે."
+  },
+  {
+    "originalNumber": 65,
+    "question": "એક પરિવારમાં વડીલોની આજ્ઞાને સર્વોપરી મનાય છે, જ્યારે બીજા પરિવારમાં ચર્ચા કરીને નિર્ણય લેવાય છે. આ શું દર્શાવે છે?",
+    "options": [
+      "નૈતિક વિચારશક્તિમાં સાંસ્કૃતિક તફાવત",
+      "બૌદ્ધિક નબળાઈ",
+      "અધ્યયન મુશ્કેલી",
+      "સ્મૃતિનો અભાવ"
+    ],
+    "answer": 0,
+    "explanation": "પરિવાર, શાળા કે સમુદાય મુજબ નૈતિક તર્ક અને મૂલ્યોમાં તફાવત જોવા મળે છે."
+  },
+  {
+    "originalNumber": 66,
+    "question": "શાળામાં શિક્ષક વિદ્યાર્થીઓને 'નિયમ તોડશો તો ઊભા રાખીશ' એમ કહીને શિસ્ત જાળવે છે. આનાથી બાળકો કયા તબક્કામાં રહેશે?",
+    "options": [
+      "તબક્કો ૧ (સજા અભિગમ)",
+      "તબક્કો ૫ (સામાજિક કરાર)",
+      "તબક્કો ૬ (સાર્વત્રિક સિદ્ધાંત)",
+      "આત્મસાક્ષાત્કાર"
+    ],
+    "answer": 0,
+    "explanation": "સજાના ડરથી શિસ્ત પાળવી એ સૌથી નીચલા તબક્કાનું વર્તન છે."
+  },
+  {
+    "originalNumber": 67,
+    "question": "જો શિક્ષક વર્ગખંડના નિયમો વિદ્યાર્થીઓ સાથે મળીને નક્કી કરે અને બધા તેને સ્વેચ્છાએ પાળે, તો તે કોહલબર્ગના કયા તબક્કાને પ્રોત્સાહન આપે છે?",
+    "options": [
+      "તબક્કો ૧",
+      "તબક્કો ૨",
+      "તબક્કો ૫ (સામાજિક કરાર)",
+      "અનૈતિકતા"
+    ],
+    "answer": 2,
+    "explanation": "લોકશાહી ઢબે સર્વસંમતિથી બનાવેલા નિયમો એ સામાજિક કરાર અભિગમ છે."
+  },
+  {
+    "originalNumber": 68,
+    "question": "કોહલબર્ગનો સિદ્ધાંત કયા તબક્કાએ 'અમૂર્ત તર્ક' પર આધારિત બને છે?",
+    "options": [
+      "તબક્કો ૧",
+      "તબક્કો ૨",
+      "તબક્કો ૪",
+      "તબક્કો ૬"
+    ],
+    "answer": 3,
+    "explanation": "સાર્વત્રિક નૈતિક સિદ્ધાંતો અમૂર્ત તર્ક અને ઉચ્ચ નૈતિક વિવેક પર આધારિત હોય છે."
+  },
+  {
+    "originalNumber": 69,
+    "question": "'શું સાચું અને શું ખોટું' તે સમજીને કાયદાના પાલન દ્વારા વ્યવસ્થા જાળવવી એ કયો તબક્કો છે?",
+    "options": [
+      "તબક્કો ૩",
+      "તબક્કો ૪",
+      "તબક્કો ૫",
+      "તબક્કો ૬"
+    ],
+    "answer": 1,
+    "explanation": "અધિકાર અને સામાજિક વ્યવસ્થા જાળવણી અભિગમમાં કાયદો અને વ્યવસ્થા મુખ્ય હોય છે."
+  },
+  {
+    "originalNumber": 70,
+    "question": "એકમ-૪ માં નૈતિકતાની ચર્ચા કયા સંદર્ભમાં કરવામાં આવી છે?",
+    "options": [
+      "વ્યક્તિનું કર્તવ્ય, અંતરાત્મા અને સમાજકલ્યાણ",
+      "ફક્ત ધાર્મિક કર્મકાંડ",
+      "ફક્ત પરીક્ષાના ગુણ",
+      "ફક્ત વ્યાપારિક નીતિ"
+    ],
+    "answer": 0,
+    "explanation": "સ્વેચ્છાએ કર્તવ્ય બજાવવું અને સમાજકલ્યાણ માટે અંગત લાભ છોડવો એ નૈતિકતાનો સાર છે."
+  },
+  {
+    "originalNumber": 71,
+    "question": "સંરચનાવાદ (Constructivism) મુજબ અધ્યયન એટલે શું?",
+    "options": [
+      "માત્ર માહિતીનો ગોખણપટ્ટી દ્વારા સંગ્રહ",
+      "અનુભવોમાંથી પોતાના જ્ઞાન અને અર્થનું સર્જન કરવાની પ્રક્રિયા",
+      "શિક્ષકના બોલેલા શબ્દોની નકલ",
+      "પરીક્ષા પાસ કરવાની તકનીક"
+    ],
+    "answer": 1,
+    "explanation": "સંરચનાવાદમાં બાળક નિષ્ક્રિય શ્રોતા નહીં, પરંતુ પોતાના અનુભવો દ્વારા અર્થસર્જન કરનાર સક્રિય શીખનાર છે."
+  },
+  {
+    "originalNumber": 72,
+    "question": "સંરચનાવાદી વર્ગખંડમાં શિક્ષકની મુખ્ય ભૂમિકા કઈ હોય છે?",
+    "options": [
+      "સત્તાધારી અને નિયંત્રક",
+      "માત્ર વ્યાખ્યાન આપનાર",
+      "માર્ગદર્શક અને સહાયક (Facilitator)",
+      "માત્ર પરીક્ષક"
+    ],
+    "answer": 2,
+    "explanation": "શિક્ષક વિદ્યાર્થીઓને જાતે જ્ઞાનનું નિર્માણ કરવા માટે જરૂરી વાતાવરણ અને માર્ગદર્શન પૂરું પાડે છે."
+  },
+  {
+    "originalNumber": 73,
+    "question": "સંરચનાવાદમાં વિદ્યાર્થીની ભૂમિકા કેવી હોય છે?",
+    "options": [
+      "નિષ્ક્રિય શ્રોતા",
+      "સક્રિય સહભાગી અને અર્થસર્જક",
+      "ફક્ત આજ્ઞાપાલક",
+      "ફક્ત નોંધ ઉતારનાર"
+    ],
+    "answer": 1,
+    "explanation": "વિદ્યાર્થી પ્રવૃત્તિ, ચર્ચા અને અનુભવ દ્વારા સક્રિયપણે શીખે છે."
+  },
+  {
+    "originalNumber": 74,
+    "question": "માહિતી સંસ્કરણની પ્રક્રિયામાં માહિતીને મગજમાં દાખલ કરી સંકેતોમાં ફેરવવાની પ્રક્રિયાને શું કહેવાય?",
+    "options": [
+      "પુનઃસ્મૃતિ (Retrieval)",
+      "સંકેતીકરણ (Encoding)",
+      "વિસ્મરણ",
+      "ધ્યાન"
+    ],
+    "answer": 1,
+    "explanation": "બાહ્ય માહિતીને મગજમાં સંગ્રહવા યોગ્ય સ્વરૂપમાં ફેરવવી તેને સંકેતીકરણ (Encoding) કહે છે."
+  },
+  {
+    "originalNumber": 75,
+    "question": "સંગ્રહાયેલી માહિતીને જરૂરિયાતના સમયે ફરીથી યાદ કરવી તેને શું કહેવાય?",
+    "options": [
+      "સંકેતીકરણ (Encoding)",
+      "પુનઃસ્મૃતિ (Retrieval)",
+      "ધ્યાન (Attention)",
+      "સંરચનાવાદ"
+    ],
+    "answer": 1,
+    "explanation": "લાંબાગાળાની સ્મૃતિમાંથી માહિતીને પાછી મેળવવાની પ્રક્રિયા એટલે પુનઃસ્મૃતિ."
+  },
+  {
+    "originalNumber": 76,
+    "question": "કઈ સ્મૃતિને 'કાર્યરત સ્મૃતિ' (Working Memory) પણ કહેવામાં આવે છે?",
+    "options": [
+      "લાંબાગાળાની સ્મૃતિ",
+      "ટૂંકાગાળાની સ્મૃતિ (Short-term Memory)",
+      "પ્રાસંગિક સ્મૃતિ",
+      "અર્થગત સ્મૃતિ"
+    ],
+    "answer": 1,
+    "explanation": "ટૂંકાગાળાની સ્મૃતિ હાલની ક્ષણે માહિતી પર પ્રક્રિયા કરવાનું કાર્ય કરતી હોવાથી તેને કાર્યરત સ્મૃતિ કહેવાય છે."
+  },
+  {
+    "originalNumber": 77,
+    "question": "નીચેનામાંથી કઈ બે સ્મૃતિઓ 'નિર્દેશક સ્મૃતિ'ના પ્રકારો છે?",
+    "options": [
+      "અનૈચ્છિક અને ઐચ્છિક સ્મૃતિ",
+      "પ્રાસંગિક અને અર્થગત સ્મૃતિ",
+      "વાચન અને લેખન સ્મૃતિ",
+      "બાહ્ય અને આંતરિક સ્મૃતિ"
+    ],
+    "answer": 1,
+    "explanation": "નિર્દેશક સ્મૃતિમાં જીવનના પ્રસંગો (પ્રાસંગિક) અને તથ્યો/અર્થો (અર્થગત) નો સમાવેશ થાય છે."
+  },
+  {
+    "originalNumber": 78,
+    "question": "જો કોઈ વિદ્યાર્થીને 'ભારતની રાજધાની નવી દિલ્હી છે' એ યાદ હોય, તો તે કયા પ્રકારની સ્મૃતિ છે?",
+    "options": [
+      "પ્રાસંગિક સ્મૃતિ",
+      "અર્થગત સ્મૃતિ (Semantic Memory)",
+      "ટૂંકાગાળાની સ્મૃતિ",
+      "અનૈચ્છિક સ્મૃતિ"
+    ],
+    "answer": 1,
+    "explanation": "સામાન્ય જ્ઞાન, તથ્યો, વ્યાખ્યાઓ અને અર્થો અર્થગત સ્મૃતિમાં સંગ્રહાય છે."
+  },
+  {
+    "originalNumber": 79,
+    "question": "“ગયા વર્ષે હું શાળાના પ્રવાસમાં સોમનાથ ગયો હતો” — આ યાદ કઈ સ્મૃતિનો ભાગ છે?",
+    "options": [
+      "અર્થગત સ્મૃતિ",
+      "પ્રાસંગિક સ્મૃતિ (Episodic Memory)",
+      "કાર્યરત સ્મૃતિ",
+      "યાંત્રિક સ્મૃતિ"
+    ],
+    "answer": 1,
+    "explanation": "વ્યક્તિના જીવનના ચોક્કસ પ્રસંગો અને અંગત અનુભવો પ્રાસંગિક સ્મૃતિમાં સંગ્રહાય છે."
+  },
+  {
+    "originalNumber": 80,
+    "question": "યાદ રાખવાની અસરકારક 'SQ3R' પદ્ધતિમાં 'S' અને 'Q' નો અર્થ શું થાય?",
+    "options": [
+      "Study, Quick",
+      "Survey, Question",
+      "Speak, Quit",
+      "Show, Quiz"
+    ],
+    "answer": 1,
+    "explanation": "SQ3R એટલે Survey (સર્વેક્ષણ), Question (પ્રશ્ન), Read (વાચન), Recite (પુનરાવર્તન) અને Review (સમીક્ષા)."
+  },
+  {
+    "originalNumber": 81,
+    "question": "SQ3R પદ્ધતિમાં '3R' નો સાચો ક્રમ કયો છે?",
+    "options": [
+      "Review, Read, Recite",
+      "Read, Recite, Review",
+      "Recite, Review, Read",
+      "Remember, Read, Repeat"
+    ],
+    "answer": 1,
+    "explanation": "પહેલા વાચન (Read), પછી મનમાં/બોલીને પુનરાવર્તન (Recite) અને અંતે સમીક્ષા (Review)."
+  },
+  {
+    "originalNumber": 82,
+    "question": "અચાનક મોટો અવાજ થતાં વર્ગખંડના બધા વિદ્યાર્થીઓનું ધ્યાન તે તરફ ખેંચાઈ જાય છે. આ કયા પ્રકારનું ધ્યાન છે?",
+    "options": [
+      "ઐચ્છિક ધ્યાન",
+      "અનૈચ્છિક ધ્યાન (Involuntary Attention)",
+      "અભ્યાસજન્ય ધ્યાન",
+      "વિશ્લેષણાત્મક ધ્યાન"
+    ],
+    "answer": 1,
+    "explanation": "કોઈ પણ પ્રયત્ન કે ઇચ્છા વગર તીવ્ર ઉદ્દીપકને કારણે ધ્યાન ખેંચાય તેને અનૈચ્છિક ધ્યાન કહે છે."
+  },
+  {
+    "originalNumber": 83,
+    "question": "એક વિદ્યાર્થી પરીક્ષાની તૈયારી માટે પૂરા સંકલ્પ સાથે ગણિતના દાખલા ગણે છે. આ કયું ધ્યાન છે?",
+    "options": [
+      "અનૈચ્છિક ધ્યાન",
+      "ઐચ્છિક ધ્યાન (Voluntary Attention)",
+      "બાહ્ય ધ્યાન",
+      "આકસ્મિક ધ્યાન"
+    ],
+    "answer": 1,
+    "explanation": "વ્યક્તિ પોતાની ઇચ્છા, રસ અને પ્રયત્નથી કોઈ બાબત પર ધ્યાન કેન્દ્રિત કરે તે ઐચ્છિક ધ્યાન છે."
+  },
+  {
+    "originalNumber": 84,
+    "question": "નીચેનામાંથી કયું પરિબળ ધ્યાનને અસર કરતું 'બાહ્ય પરિબળ' છે?",
+    "options": [
+      "રુચિ",
+      "વસ્તુનું કદ અને તીવ્રતા",
+      "મનોદશા",
+      "ટેવ"
+    ],
+    "answer": 1,
+    "explanation": "રુચિ, મનોદશા અને ટેવ આંતરિક પરિબળો છે, જ્યારે કદ, તીવ્રતા, ગતિ, નવીનતા બાહ્ય પરિબળો છે."
+  },
+  {
+    "originalNumber": 85,
+    "question": "નીચેનામાંથી કયું પરિબળ ધ્યાનને અસર કરતું 'આંતરિક પરિબળ' છે?",
+    "options": [
+      "ઉદ્દીપકની ગતિ",
+      "રંગની વિરોધાભાસતા",
+      "વ્યક્તિની રુચિ અને જરૂરિયાત",
+      "અવાજની પ્રબળતા"
+    ],
+    "answer": 2,
+    "explanation": "વ્યક્તિની રુચિ, જરૂરિયાત, આદત અને લક્ષ્ય એ ધ્યાનનાં આંતરિક પરિબળો છે."
+  },
+  {
+    "originalNumber": 86,
+    "question": "ડિસ્લેક્સિઆ (Dyslexia) એ કયા પ્રકારની અધ્યયન મુશ્કેલી છે?",
+    "options": [
+      "ગણન સંબંધિત મુશ્કેલી",
+      "વાચન સંબંધિત મુશ્કેલી",
+      "લેખન સંબંધિત મુશ્કેલી",
+      "શ્રવણ સંબંધિત મુશ્કેલી"
+    ],
+    "answer": 1,
+    "explanation": "ડિસ્લેક્સિઆ ધરાવતા બાળકોને અક્ષરો ઓળખવામાં અને વાંચવામાં તકલીફ પડે છે."
+  },
+  {
+    "originalNumber": 87,
+    "question": "એક વિદ્યાર્થી 'b' ને 'd' અથવા 'saw' ને 'was' વાંચે છે. તેને કઈ અધ્યયન મુશ્કેલી હોવાની સંભાવના છે?",
+    "options": [
+      "ડિસ્કેલ્ક્યુલિઆ",
+      "ડિસગ્રાફિઆ",
+      "ડિસ્લેક્સિઆ",
+      "એડીએચડી"
+    ],
+    "answer": 2,
+    "explanation": "અક્ષરોને ઉલટા વાંચવા કે મિશ્રિત કરવા એ ડિસ્લેક્સિઆનું મુખ્ય લક્ષણ છે."
+  },
+  {
+    "originalNumber": 88,
+    "question": "ડિસ્કેલ્ક્યુલિઆ (Dyscalculia) કઈ બાબત સાથે સંબંધિત છે?",
+    "options": [
+      "વાચન",
+      "લેખન",
+      "ગણન (ગણિતની ગણતરી)",
+      "ભાષણ"
+    ],
+    "answer": 2,
+    "explanation": "આંકડાઓની સમજ, સરવાળા-બાદબાકી અને ગણિતની મૂળભૂત ક્રિયાઓમાં પડતી મુશ્કેલી એટલે ડિસ્કેલ્ક્યુલિઆ."
+  },
+  {
+    "originalNumber": 89,
+    "question": "એક બાળકને નોટબુકમાં અક્ષરો સુંદર લખવામાં, શબ્દો વચ્ચે યોગ્ય જગ્યા રાખવામાં અને પેન પકડવામાં ખૂબ તકલીફ પડે છે. આ શું દર્શાવે છે?",
+    "options": [
+      "ડિસ્લેક્સિઆ",
+      "ડિસગ્રાફિઆ (Dysgraphia)",
+      "ડિસ્કેલ્ક્યુલિઆ",
+      "અનૈચ્છિક ધ્યાન"
+    ],
+    "answer": 1,
+    "explanation": "ડિસગ્રાફિઆ એ લેખન સંબંધિત અધ્યયન મુશ્કેલી છે."
+  },
+  {
+    "originalNumber": 90,
+    "question": "નીચેનામાંથી સાચું જોડકું પસંદ કરો:",
+    "options": [
+      "ડિસ્લેક્સિઆ – ગણન",
+      "ડિસ્કેલ્ક્યુલિઆ – લેખન",
+      "ડિસગ્રાફિઆ – લેખન",
+      "ડિસ્લેક્સિઆ – લેખન"
+    ],
+    "answer": 2,
+    "explanation": "ડિસ્લેક્સિઆ (વાચન), ડિસ્કેલ્ક્યુલિઆ (ગણન) અને ડિસગ્રાફિઆ (લેખન)."
+  },
+  {
+    "originalNumber": 91,
+    "question": "ડિસ્કેલ્ક્યુલિઆ ધરાવતા વિદ્યાર્થીને શીખવવા માટે શિક્ષકે કઈ પ્રયુક્તિ વાપરવી જોઈએ?",
+    "options": [
+      "ફક્ત મૌખિક દાખલા ગણાવવા",
+      "મૂર્ત વસ્તુઓ (મણકા, ચિત્રો, બ્લોક્સ) નો ઉપયોગ કરી પ્રવૃત્તિ દ્વારા સમજાવવું",
+      "તેને સજા કરવી",
+      "તેને ગણિતના વર્ગમાંથી બહાર મોકલવો"
+    ],
+    "answer": 1,
+    "explanation": "મૂર્ત અને દૃશ્ય સાધનોની મદદથી ગણિતની સંકલ્પનાઓ સરળતાથી સમજાવી શકાય છે."
+  },
+  {
+    "originalNumber": 92,
+    "question": "ડિસ્લેક્સિઆ ધરાવતા બાળક માટે નીચેનામાંથી શું મદદરૂપ થાય?",
+    "options": [
+      "ફક્ત ઝડપથી વાંચવા દબાણ કરવું",
+      "ઓડિયો-વિઝ્યુઅલ સામગ્રી અને બહુ-સંવેદી (Multi-sensory) શિક્ષણ પદ્ધતિ",
+      "નાના અક્ષરોવાળું પુસ્તક આપવું",
+      "બીજા વિદ્યાર્થીઓ સામે તેની મજાક ઉડાવવી"
+    ],
+    "answer": 1,
+    "explanation": "સાંભળીને, જોઈને અને સ્પર્શ કરીને શીખવાથી વાચન મુશ્કેલી ધરાવતા બાળકોને ઘણી મદદ મળે છે."
+  },
+  {
+    "originalNumber": 93,
+    "question": "અધ્યયન મુશ્કેલીઓ (Learning Disabilities) ધરાવતા બાળકો વિશે કયું વિધાન સાચું છે?",
+    "options": [
+      "તેમની બુદ્ધિઆંક હંમેશાં ખૂબ ઓછો હોય છે",
+      "તેઓ ક્યારેય શીખી શકતા નથી",
+      "તેઓ સામાન્ય કે ઉચ્ચ બુદ્ધિક્ષમતા ધરાવી શકે છે, ફક્ત ચોક્કસ કૌશલ્યમાં મુશ્કેલી હોય છે",
+      "તે માત્ર આળસના કારણે થાય છે"
+    ],
+    "answer": 2,
+    "explanation": "અધ્યયન મુશ્કેલી એ બૌદ્ધિક મંદતા નથી, યોગ્ય પ્રયુક્તિથી તેઓ સારી પ્રગતિ કરી શકે છે."
+  },
+  {
+    "originalNumber": 94,
+    "question": "જો કોઈ વિદ્યાર્થીને વર્ગમાં વાંચતી વખતે તકલીફ પડે, તો સંરચનાવાદી શિક્ષક શું કરશે?",
+    "options": [
+      "તેને બેસાડી દેશે",
+      "ધીરજ રાખીને, સહાયક બનીને તેને યોગ્ય સમય અને ચિત્રાત્મક/ઓડિયો મદદ પૂરી પાડશે",
+      "તેના વાલીને ફરિયાદ કરશે",
+      "તેને લખવાની સજા આપશે"
+    ],
+    "answer": 1,
+    "explanation": "શિક્ષક સહાયક (Facilitator) હોવાથી બાળકની ગતિ અને જરૂરિયાત મુજબ મદદ કરે છે."
+  },
+  {
+    "originalNumber": 95,
+    "question": "ટૂંકાગાળાની સ્મૃતિમાંથી માહિતીને લાંબાગાળાની સ્મૃતિમાં લઈ જવા માટે શું અત્યંત અસરકારક છે?",
+    "options": [
+      "એકવાર વાંચીને ભૂલી જવું",
+      "અર્થસભર સંકેતીકરણ, પુનરાવર્તન અને SQ3R પદ્ધતિ",
+      "ઊંઘનો ત્યાગ",
+      "ફક્ત ચિત્રો જોયા કરવા"
+    ],
+    "answer": 1,
+    "explanation": "અર્થ સાથે જોડીને પુનરાવર્તન કરવાથી માહિતી લાંબા સમય સુધી યાદ રહે છે."
+  },
+  {
+    "originalNumber": 96,
+    "question": "માહિતી સંસ્કરણના મુખ્ય ત્રણ તબક્કા કયા છે?",
+    "options": [
+      "વાચન, લેખન, ગણન",
+      "સંકેતીકરણ, સંગ્રહ અને પુનઃસ્મૃતિ",
+      "ધ્યાન, રસ અને અભિરુચિ",
+      "આત્મનિરીક્ષણ, સાક્ષાત્કાર અને નિરૂપણ"
+    ],
+    "answer": 1,
+    "explanation": "Encoding (સંકેતીકરણ), Storage (સંગ્રહ) અને Retrieval (પુનઃસ્મૃતિ) એ સ્મૃતિ પ્રક્રિયાના મુખ્ય તબક્કા છે."
+  },
+  {
+    "originalNumber": 97,
+    "question": "વર્ગખંડમાં શિક્ષક પાઠની શરૂઆતમાં રસપ્રદ પ્રશ્ન પૂછે છે કે ચિત્ર બતાવે છે. તેનો મુખ્ય હેતુ શું છે?",
+    "options": [
+      "સમય પસાર કરવો",
+      "વિદ્યાર્થીઓનું ધ્યાન કેન્દ્રિત કરવું અને પૂર્વજ્ઞાન જોડવું",
+      "વિદ્યાર્થીઓને ડરાવવા",
+      "ગૃહકાર્ય આપવું"
+    ],
+    "answer": 1,
+    "explanation": "નવીનતા અને રસ ઉત્પન્ન કરીને શિક્ષક ઐચ્છિક/અનૈચ્છિક ધ્યાનને અધ્યયન તરફ વાળે છે."
+  },
+  {
+    "originalNumber": 98,
+    "question": "'આત્મવિશ્લેષણ અને સ્વ-પૃથક્કરણ' તથા 'સંરચનાવાદ' વચ્ચે કઈ સમાનતા છે?",
+    "options": [
+      "બંનેમાં ગોખણપટ્ટી પર ભાર મુકાય છે",
+      "બંનેમાં વ્યક્તિની પોતાની સક્રિય ભૂમિકા અને અનુભવોમાંથી સમજણ કેળવવાની વાત છે",
+      "બંનેમાં બાહ્ય સજાનું મહત્ત્વ છે",
+      "બંને વચ્ચે કોઈ સંબંધ નથી"
+    ],
+    "answer": 1,
+    "explanation": "બંને પ્રક્રિયાઓમાં વ્યક્તિ પોતે સક્રિય રહીને પોતાના અંદરના જ્ઞાન અને 'સ્વ'નું નિર્માણ કરે છે."
+  },
+  {
+    "originalNumber": 99,
+    "question": "એક વિદ્યાર્થીની પરીક્ષામાં ખરાબ અક્ષર અને જોડણીની ભૂલોને કારણે ગુણ કપાય છે, પણ તેને બધા જવાબ મૌખિક આવડે છે. તેને કઈ મુશ્કેલી હોઈ શકે?",
+    "options": [
+      "ડિસગ્રાફિઆ",
+      "ડિસ્કેલ્ક્યુલિઆ",
+      "સ્મૃતિનો નાશ",
+      "નૈતિક વિકાસનો અભાવ"
+    ],
+    "answer": 0,
+    "explanation": "મૌખિક આવડત હોવા છતાં લેખનમાં મુશ્કેલી પડવી એ ડિસગ્રાફિઆનું લક્ષણ છે."
+  },
+  {
+    "originalNumber": 100,
+    "question": "“શિક્ષણ એ માત્ર માહિતીનો સંગ્રહ નથી, પરંતુ અનુભવોમાંથી પોતાના જ્ઞાન અને 'સ્વ'નું સર્જન કરવાની યાત્રા છે.” — આ વાક્ય કોર્સ-૧ (અ) ના કયા બે એકમોનો સાર છે?",
+    "options": [
+      "એકમ–૧ (બોધ અને જ્ઞાન) અને એકમ–૪ (સ્વ અને નૈતિક વિકાસ)",
+      "ફક્ત ગણિત અને વિજ્ઞાન",
+      "ફક્ત પરીક્ષા પદ્ધતિ",
+      "ફક્ત શાળા સંચાલન"
+    ],
+    "answer": 0,
+    "explanation": "અનુભવોમાંથી જ્ઞાનનું સર્જન (એકમ-૧: સંરચનાવાદ) અને 'સ્વ'નું સર્જન (એકમ-૪: સ્વ-ઓળખ) એ બંનેનો આ સમન્વિત સાર છે."
+  }
+];
+
+    const STORAGE_KEY = "state_" + TEST_CONFIG.testId;
+    const THEME_KEY = "tet1_theme_pref";
+    const KEYS = ["A", "B", "C", "D"];
+
+    let state = {
+      started: false,
+      completed: false,
+      studentName: "",
+      rollNumber: "",
+      currentIndex: 0,
+      maxReachedIndex: 0,
+      answers: {},       // index -> optionIndex
+      reviews: {},       // index -> true/false
+      startTimestamp: null,
+      elapsedAtSubmit: 0
+    };
+
+    let timerHandle = null;
+    let warnShown = false;
+    let critShown = false;
+
+    const $ = (id) => document.getElementById(id);
+
+    function formatHMS(sec) {
+      sec = Math.max(0, Math.floor(sec));
+      const h = String(Math.floor(sec / 3600)).padStart(2, "0");
+      const m = String(Math.floor((sec % 3600) / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${h}:${m}:${s}`;
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") return parsed;
+      } catch (e) {}
+      return null;
+    }
+
+    function clearState() {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      $("themeToggle").textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(el => el.classList.remove("active"));
+      $(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function getCounts() {
+      let attempted = 0, correct = 0, wrong = 0, review = 0;
+      QUESTIONS.forEach((q, idx) => {
+        if (state.answers[idx] !== undefined) {
+          attempted++;
+          if (state.answers[idx] === q.answer) correct++;
+          else wrong++;
+        }
+        if (state.reviews[idx]) review++;
+      });
+      return { attempted, remaining: QUESTIONS.length - attempted, correct, wrong, review };
+    }
+
+    function getScore() {
+      const c = getCounts();
+      return (c.correct * TEST_CONFIG.correctMarks) - (c.wrong * (TEST_CONFIG.negativeMarking ? Math.abs(TEST_CONFIG.wrongMarks) : 0));
+    }
+
+    function getRemainingSeconds() {
+      if (!state.startTimestamp) return TEST_CONFIG.durationSeconds;
+      const elapsed = Math.floor((Date.now() - state.startTimestamp) / 1000);
+      return Math.max(0, TEST_CONFIG.durationSeconds - elapsed);
+    }
+
+    function startTimer() {
+      stopTimer();
+      const tick = () => {
+        if (state.completed) { stopTimer(); return; }
+        const rem = getRemainingSeconds();
+        const el = $("timerDisplay");
+        el.textContent = formatHMS(rem);
+        el.classList.toggle("warn", rem <= 300 && rem > 60);
+        el.classList.toggle("crit", rem <= 60);
+        if (rem === 300 && !warnShown) warnShown = true;
+        if (rem === 60 && !critShown) critShown = true;
+        if (rem <= 0) {
+          stopTimer();
+          finalizeTest(true);
+        }
+      };
+      tick();
+      timerHandle = setInterval(tick, 1000);
+    }
+
+    function stopTimer() {
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+    }
+
+    function renderNavigator() {
+      const grid = $("navGrid");
+      grid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "nav-dot";
+        b.textContent = String(idx + 1).padStart(2, "0");
+        if (idx === state.currentIndex) b.classList.add("current");
+        if (state.answers[idx] !== undefined) {
+          b.classList.add(state.answers[idx] === q.answer ? "correct" : "wrong");
+        }
+        if (state.reviews[idx]) b.classList.add("review");
+        if (TEST_CONFIG.sequentialMode && idx > state.maxReachedIndex) b.disabled = true;
+        b.addEventListener("click", () => {
+          state.currentIndex = idx;
+          saveState();
+          renderQuestion();
+        });
+        grid.appendChild(b);
+      });
+    }
+
+    function updateHeaderAndStats() {
+      const c = getCounts();
+      const total = QUESTIONS.length;
+      const score = getScore();
+      $("hdrQPos").textContent = `પ્રશ્ન ${String(state.currentIndex + 1).padStart(2, "0")} / ${total}`;
+      $("hdrAttempted").textContent = `Attempted: ${c.attempted}`;
+      $("hdrScore").textContent = `Score: ${score}`;
+      $("progFill").style.width = `${Math.round((c.attempted / total) * 100)}%`;
+
+      $("stAtt").textContent = c.attempted;
+      $("stRem").textContent = c.remaining;
+      $("stCor").textContent = c.correct;
+      $("stWrg").textContent = c.wrong;
+      $("stRev").textContent = c.review;
+
+      const allDone = c.attempted === total;
+      $("submitBtn").disabled = !allDone;
+      $("submitLockNote").textContent = allDone
+        ? "તમામ પ્રશ્નો પૂર્ણ થઈ ગયા છે. હવે તમે ટેસ્ટ Submit કરી શકો છો."
+        : `બધા ${total} પ્રશ્નોના જવાબ આપ્યા પછી જ ટેસ્ટ Submit કરી શકાશે. (Attempted: ${c.attempted} / ${total})`;
+    }
+
+    function renderQuestion() {
+      const idx = state.currentIndex;
+      const q = QUESTIONS[idx];
+      const total = QUESTIONS.length;
+      const selected = state.answers[idx];
+      const locked = selected !== undefined;
+
+      $("qBadge").textContent = `QUESTION ${String(idx + 1).padStart(2, "0")} / ${total}`;
+      $("qOrigBadge").textContent = q.originalNumber ? `મૂળ ક્રમ: #${q.originalNumber}` : "";
+      $("qText").textContent = q.question;
+
+      const box = $("optionsBox");
+      box.innerHTML = "";
+      q.options.forEach((opt, oi) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn";
+        const k = document.createElement("span");
+        k.className = "opt-key";
+        k.textContent = KEYS[oi];
+        const t = document.createElement("span");
+        t.textContent = opt;
+        btn.appendChild(k);
+        btn.appendChild(t);
+
+        if (locked) {
+          btn.disabled = true;
+          if (oi === q.answer) btn.classList.add("correct");
+          else if (oi === selected) btn.classList.add("wrong");
+        } else {
+          btn.addEventListener("click", () => handleAnswer(idx, oi));
+        }
+        box.appendChild(btn);
+      });
+
+      const evalBox = $("evalBox");
+      evalBox.className = "eval-box";
+      if (locked) {
+        const isOk = selected === q.answer;
+        evalBox.classList.add("show", isOk ? "ok" : "no");
+        $("evalStatus").textContent = isOk ? "✓ CORRECT ANSWER" : "✕ INCORRECT ANSWER";
+        $("evalExp").textContent = q.explanation || "સમજૂતી ઉપલબ્ધ નથી.";
+      }
+
+      $("prevBtn").disabled = idx === 0;
+      $("nextBtn").disabled = !locked || idx === total - 1;
+      $("reviewFlagBtn").textContent = state.reviews[idx] ? "★ REVIEWED" : "🔖 REVIEW";
+
+      updateHeaderAndStats();
+      renderNavigator();
+    }
+
+    function handleAnswer(idx, optionIndex) {
+      if (state.completed || state.answers[idx] !== undefined) return;
+      state.answers[idx] = optionIndex;
+      const isOk = optionIndex === QUESTIONS[idx].answer;
+      if (!isOk && navigator.vibrate) {
+        try { navigator.vibrate([150, 80, 150]); } catch (e) {}
+      }
+      if (idx + 1 > state.maxReachedIndex && idx + 1 < QUESTIONS.length) {
+        state.maxReachedIndex = idx + 1;
+      }
+      saveState();
+      renderQuestion();
+    }
+
+    function getPerfMeta(pct) {
+      if (pct >= 90) return { badge: "OUTSTANDING", msg: "અદ્ભુત પ્રદર્શન! તમારી TET-1 તૈયારી શ્રેષ્ઠ સ્તરે છે." };
+      if (pct >= 80) return { badge: "EXCELLENT", msg: "ખૂબ જ ઉત્તમ! આ જ લય જાળવી રાખો." };
+      if (pct >= 70) return { badge: "VERY GOOD", msg: "સારી મહેનત! થોડું વધુ પુનરાવર્તન તમને ટોચ પર પહોંચાડશે." };
+      if (pct >= 60) return { badge: "GOOD", msg: "સારો પ્રયાસ! નબળા મુદ્દાઓ પર ધ્યાન આપો." };
+      return { badge: "KEEP GOING", msg: "હિંમત ન હારો! નિયમિત અભ્યાસથી ચોક્કસ સફળતા મળશે." };
+    }
+
+    function finalizeTest(isAuto) {
+      if (state.completed) return;
+      state.completed = true;
+      stopTimer();
+      const elapsed = state.startTimestamp ? Math.min(TEST_CONFIG.durationSeconds, Math.floor((Date.now() - state.startTimestamp) / 1000)) : 0;
+      state.elapsedAtSubmit = elapsed;
+      saveState();
+      renderResult();
+      showScreen("resultScreen");
+    }
+
+    function renderResult() {
+      const c = getCounts();
+      const total = QUESTIONS.length;
+      const score = getScore();
+      const pct = total > 0 ? Math.round((score / (total * TEST_CONFIG.marksPerQuestion)) * 100) : 0;
+      const acc = c.attempted > 0 ? Math.round((c.correct / c.attempted) * 100) : 0;
+      const meta = getPerfMeta(pct);
+
+      $("resStudentName").textContent = state.studentName || "વિદ્યાર્થી";
+      $("resRoll").textContent = state.rollNumber ? `Roll / ID: ${state.rollNumber}` : "";
+      $("resPct").textContent = `${pct}%`;
+      $("scoreRing").style.background = `conic-gradient(${pct >= 60 ? "var(--success)" : "var(--warning)"} ${pct * 3.6}deg, var(--surface-2) 0deg)`;
+      $("resBadge").textContent = meta.badge;
+      $("resMsg").textContent = meta.msg;
+      $("resScore").textContent = `${score} / ${total}`;
+      $("resAcc").textContent = `${acc}%`;
+      $("resCor").textContent = c.correct;
+      $("resWrg").textContent = c.wrong;
+      $("resUn").textContent = c.remaining;
+      $("resTime").textContent = formatHMS(state.elapsedAtSubmit);
+
+      const revList = $("reviewList");
+      revList.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const ans = state.answers[idx];
+        const status = ans === undefined ? "na" : (ans === q.answer ? "ok" : "no");
+        const statusLabel = ans === undefined ? "⚪ Unanswered" : (ans === q.answer ? "🟢 Correct" : "🔴 Incorrect");
+        const div = document.createElement("div");
+        div.className = `review-item ${status}`;
+        div.innerHTML = `
+          <div class="rev-q">પ્રશ્ન ${String(idx + 1).padStart(2, "0")} (મૂળ #${q.originalNumber}): ${q.question}</div>
+          <div class="rev-line"><strong>Status:</strong> ${statusLabel}</div>
+          <div class="rev-line"><strong>તમારો જવાબ:</strong> ${ans !== undefined ? KEYS[ans] + ". " + q.options[ans] : "આપેલ નથી"}</div>
+          <div class="rev-line"><strong>સાચો જવાબ:</strong> ${KEYS[q.answer]}. ${q.options[q.answer]}</div>
+          <div class="rev-line"><strong>સમજૂતી:</strong> ${q.explanation || "સમજૂતી ઉપલબ્ધ નથી."}</div>
+        `;
+        revList.appendChild(div);
+      });
+    }
+
+    function buildShareText() {
+      const c = getCounts();
+      const total = QUESTIONS.length;
+      const score = getScore();
+      const pct = Math.round((score / total) * 100);
+      const acc = c.attempted > 0 ? Math.round((c.correct / c.attempted) * 100) : 0;
+      const meta = getPerfMeta(pct);
+      return `🎯 ${TEST_CONFIG.title}\n📚 Test: ${TEST_CONFIG.subject}\n👤 Name: ${state.studentName}\n🏆 Score: ${score} / ${total}\n📊 Percentage: ${pct}%\n🎯 Accuracy: ${acc}%\n🔥 Performance: ${meta.badge}\n\nમહેનત ચાલુ રાખો...\nTET-1 લક્ષ્ય સુધી પહોંચવાનું છે! 🚀\n\n#TET1લક્ષ્યવેધ2026 #TET1Preparation`;
+    }
+
+    function generateResultCardCanvas() {
+      const c = getCounts();
+      const total = QUESTIONS.length;
+      const score = getScore();
+      const pct = Math.round((score / total) * 100);
+      const acc = c.attempted > 0 ? Math.round((c.correct / c.attempted) * 100) : 0;
+      const meta = getPerfMeta(pct);
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 1080; canvas.height = 1080;
+      const ctx = canvas.getContext("2d");
+
+      const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+      grad.addColorStop(0, "#0f172a");
+      grad.addColorStop(1, "#1d4ed8");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 1080, 1080);
+
+      ctx.fillStyle = "rgba(255,255,255,0.08)";
+      ctx.roundRect(60, 60, 960, 960, 42);
+      ctx.fill();
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 52px sans-serif";
+      ctx.fillText("🎯 TET-1 લક્ષ્યવેધ 2026", 540, 165);
+      ctx.font = "600 28px sans-serif";
+      ctx.fillStyle = "#cbd5e1";
+      ctx.fillText("RESULT CARD • 100 MCQ PRACTICE", 540, 220);
+
+      ctx.fillStyle = "#fbbf24";
+      ctx.font = "bold 46px sans-serif";
+      ctx.fillText(state.studentName || "વિદ્યાર્થી", 540, 325);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 120px sans-serif";
+      ctx.fillText(`${pct}%`, 540, 495);
+
+      ctx.font = "bold 36px sans-serif";
+      ctx.fillStyle = "#86efac";
+      ctx.fillText(`Score: ${score} / ${total}   •   Accuracy: ${acc}%`, 540, 575);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "600 32px sans-serif";
+      ctx.fillText(`Correct: ${c.correct}   |   Wrong: ${c.wrong}   |   Badge: ${meta.badge}`, 540, 645);
+
+      ctx.fillStyle = "#e2e8f0";
+      ctx.font = "600 28px sans-serif";
+      ctx.fillText("શાહરૂખખાન ચૌહાણ", 540, 860);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "24px sans-serif";
+      ctx.fillText("નઘાતપોર પ્રાથમિક શાળા • તા. ગરુડેશ્વર • જી. નર્મદા", 540, 905);
+
+      return canvas;
+    }
+
+    // Event Bindings
+    $("themeToggle").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme");
+      applyTheme(cur === "dark" ? "light" : "dark");
+    });
+
+    $("startBtn").addEventListener("click", () => {
+      const name = $("studentName").value.trim();
+      if (!name) {
+        alert("કૃપા કરીને તમારું નામ દાખલ કરો.");
+        $("studentName").focus();
+        return;
+      }
+      $("startModal").classList.add("open");
+    });
+
+    $("cancelStartBtn").addEventListener("click", () => $("startModal").classList.remove("open"));
+    $("confirmStartBtn").addEventListener("click", () => {
+      $("startModal").classList.remove("open");
+      state = {
+        started: true, completed: false,
+        studentName: $("studentName").value.trim(),
+        rollNumber: $("rollNumber").value.trim(),
+        currentIndex: 0, maxReachedIndex: 0,
+        answers: {}, reviews: {},
+        startTimestamp: Date.now(), elapsedAtSubmit: 0
+      };
+      saveState();
+      showScreen("testScreen");
+      renderQuestion();
+      startTimer();
+    });
+
+    $("prevBtn").addEventListener("click", () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        saveState();
+        renderQuestion();
+      }
+    });
+
+    $("nextBtn").addEventListener("click", () => {
+      if (state.answers[state.currentIndex] !== undefined && state.currentIndex < QUESTIONS.length - 1) {
+        state.currentIndex++;
+        if (state.currentIndex > state.maxReachedIndex) state.maxReachedIndex = state.currentIndex;
+        saveState();
+        renderQuestion();
+      }
+    });
+
+    $("reviewFlagBtn").addEventListener("click", () => {
+      state.reviews[state.currentIndex] = !state.reviews[state.currentIndex];
+      saveState();
+      renderQuestion();
+    });
+
+    $("submitBtn").addEventListener("click", () => {
+      const c = getCounts();
+      $("submitSummaryText").textContent = `Answered: ${c.attempted} | Unanswered: ${c.remaining} | Marked for Review: ${c.review}`;
+      $("submitModal").classList.add("open");
+    });
+
+    $("continueTestBtn").addEventListener("click", () => $("submitModal").classList.remove("open"));
+    $("confirmSubmitBtn").addEventListener("click", () => {
+      $("submitModal").classList.remove("open");
+      finalizeTest(false);
+    });
+
+    $("toggleReviewBtn").addEventListener("click", () => {
+      const sec = $("reviewSection");
+      sec.style.display = sec.style.display === "none" ? "block" : "none";
+      if (sec.style.display === "block") sec.scrollIntoView({ behavior: "smooth" });
+    });
+
+    $("shareScoreBtn").addEventListener("click", async () => {
+      const text = buildShareText();
+      if (navigator.share) {
+        try { await navigator.share({ title: TEST_CONFIG.title, text }); return; } catch (e) {}
+      }
+      try {
+        await navigator.clipboard.writeText(text);
+        alert("સ્કોર મેસેજ Clipboardમાં Copy થઈ ગયો છે!");
+      } catch (e) {
+        prompt("આ મેસેજ Copy કરો:", text);
+      }
+    });
+
+    $("shareCardBtn").addEventListener("click", () => {
+      try {
+        const canvas = generateResultCardCanvas();
+        const link = document.createElement("a");
+        link.download = "TET1_Lakshyavedh_2026_Result.png";
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+      } catch (e) {
+        alert("Result Card ડાઉનલોડ કરી શકાયું નથી.");
+      }
+    });
+
+    $("restartBtn").addEventListener("click", () => {
+      if (confirm("શું તમે ખરેખર નવી ટેસ્ટ શરૂ કરવા માંગો છો?")) {
+        clearState();
+        location.reload();
+      }
+    });
+
+    $("resumeTestBtn").addEventListener("click", () => {
+      $("resumeModal").classList.remove("open");
+      if (state.completed) {
+        renderResult();
+        showScreen("resultScreen");
+      } else {
+        showScreen("testScreen");
+        renderQuestion();
+        startTimer();
+      }
+    });
+
+    $("newTestFromResumeBtn").addEventListener("click", () => {
+      $("resumeModal").classList.remove("open");
+      clearState();
+      showScreen("welcomeScreen");
+    });
+
+    // Init
+    (function init() {
+      const savedTheme = (() => { try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; } })();
+      applyTheme(savedTheme === "dark" ? "dark" : "light");
+
+      $("infoTotalQ").textContent = QUESTIONS.length;
+      $("infoTotalM").textContent = QUESTIONS.length * TEST_CONFIG.marksPerQuestion;
+      $("infoDuration").textContent = `${TEST_CONFIG.durationSeconds / 60} મિનિટ`;
+      $("infoNeg").textContent = TEST_CONFIG.negativeMarking ? "હા" : "નહીં";
+
+      const prev = loadState();
+      if (prev && prev.started) {
+        state = prev;
+        $("studentName").value = state.studentName || "";
+        $("rollNumber").value = state.rollNumber || "";
+        $("resumeModal").classList.add("open");
+      }
+    })();
+  </script>
+</body>
+</html>
